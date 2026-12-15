@@ -27,7 +27,7 @@ export function DesignToggle() {
             <Switch id="design-toggle" size="sm" checked={on} onCheckedChange={toggle} aria-label="Show the remastered design" />
           </label>
         </TooltipTrigger>
-        <TooltipContent side="top" align="end">
+        <TooltipContent side="left" sideOffset={8}>
           {on ? 'Switch back to the original website design' : 'See the remastered design — same information, rebuilt'}
         </TooltipContent>
       </Tooltip>

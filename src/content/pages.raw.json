@@ -1,0 +1,6318 @@
+{
+ "home": {
+  "url": "https://nvbayombonglgu.com/",
+  "title": "main page - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=766,fit=crop/YX4xo6W32yHjOboq/bay-gg-dWxOoNMrGVIB5XED.png",
+    "alt": "Bay Gg DWxOoNMrGVIB5XED"
+   },
+   {
+    "t": "h4",
+    "text": "The Official Website of the Municipality of Bayombong, Nueva Vizcaya"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=362,fit=crop/YX4xo6W32yHjOboq/logo-bagong-pilipinas-2-mP439zr486Hn4yqk.png",
+    "alt": "Logo Bagong Pilipinas 2 MP439zr486Hn4yqk"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=740,fit=crop/YX4xo6W32yHjOboq/tgb-name-A0xj054Pwlsl7W8N.png",
+    "alt": "Tgb Name A0xj054Pwlsl7W8N"
+   },
+   {
+    "t": "h2",
+    "text": "History of Bayombong"
+   },
+   {
+    "t": "p",
+    "text": "The history of the municipality of Bayombong could be claimed to be on April 12, 1739. with a first mass celebrated by Reverent Father Pedro Freire, an Augustinian Priest, in a temporary chapel set at the foot of Bangan Hill."
+   },
+   {
+    "t": "p",
+    "text": "Prior to the arrival of the Spaniards, the town was inhabited by the Ifugaos and in 1718 they were followed by the Gaddanes from Daruyat, Angadanan, Isabela, and Amanga, Cagayan and the Malaates from Isabela. The Gaddanes, known today as the Gaddangs, were fierce warriors and drove away the Ifugaos to their new settlement in Ifugao province."
+   },
+   {
+    "t": "p",
+    "text": "The name Bayombong came from the Gaddang word “bayongyong” which means confluence of a mighty river. Bayongyongs are bamboos about two meters long used by Maalats to carry fresh water from wells built along the river banks, During the 1st tribal war between the Maalats and the Gaddanes, the Maalats lost and retreated leaving behind scattered bayongyongs. The place was thus named Bayumbung as a sign of Gaddanes’ first victory. The term was later changed by the Spanish friars to “Bayombong” to mellow the harsh, unpleasant and hard sounding word “Bayumbung”."
+   },
+   {
+    "t": "p",
+    "text": "After 15 years from its foundation on 1740, the town Bayombong was administered by friars, local governance was focus on education and religious activities. The year 1754 marked the beginning of the formal organization of local government with the appointment of a CAPITAN DEL PUEBLO as the chief executive followed by five (5) more until the year 1765. On 1789, the title of the chief executive was changed to GOBERNADORCILLO and on 1893 was again changed to CAPITAN MUNICIPAL. During the revolutionary government on 1896, the PRESIDENTE LOCAL was the term used for the chief executive but this again was changed to MAYOR on 1937 as per provision of the Commonwealth Constitution."
+   },
+   {
+    "t": "p",
+    "text": "Bayombong is a first-class municipality and one of the biggest towns of the province in terms of development and is centrally located amidst surrounding mountain ranges. Bayombong is the capital town of the province of Nueva Vizcaya and it is in this municipality that the seat of the Provincial Government and where various National Government Offices are located. The municipality is also known as the educational center of the Province."
+   },
+   {
+    "t": "iframe",
+    "src": "https://maps.google.com/maps?q=bayombong&t=m&z=11&output=embed&iwloc=near"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/dji_0127-mePJlrWQVZUbk9j5.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/dji_0127-mePJlrWQVZUbk9j5.JPG",
+    "alt": "Dji 0127 MePJlrWQVZUbk9j5"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/dji_0129-AQEZNR6W7NtZvbeM.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/dji_0129-AQEZNR6W7NtZvbeM.JPG",
+    "alt": "Dji 0129 AQEZNR6W7NtZvbeM"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/dji_0126-dOqDzKjpL7S6BZpw.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/dji_0126-dOqDzKjpL7S6BZpw.JPG",
+    "alt": "Dji 0126 DOqDzKjpL7S6BZpw"
+   }
+  ],
+  "bgs": []
+ },
+ "about-us": {
+  "url": "https://nvbayombonglgu.com/contact/about-us/",
+  "title": "About us - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "About us"
+   }
+  ],
+  "bgs": []
+ },
+ "list-of-lgu-officials": {
+  "url": "https://nvbayombonglgu.com/list-of-lgu-officials/",
+  "title": "List of LGU Officials - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Logos/Bayan%20ng%20Bayombong%20Logo.png",
+    "alt": "Bayan%20ng%20Bayombong%20Logo"
+   },
+   {
+    "t": "h4",
+    "text": "Sangguniang Bayan"
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Logos/Bagong%20Pilipinas%20Logo.png?updatedAt=1794356335112",
+    "alt": "Bagong%20Pilipinas%20Logo"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/cabauatan-mP4392P2RvSJzlXO.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/cabauatan-mP4392P2RvSJzlXO.JPG",
+    "alt": "Cabauatan MP4392P2RvSJzlXO"
+   },
+   {
+    "t": "h5",
+    "text": "HON. RAMON T. CABAUTAN JR."
+   },
+   {
+    "t": "h5",
+    "text": "Municipal Vice Mayor"
+   },
+   {
+    "t": "h2",
+    "text": "Municipal Councilors"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=512,fit=crop/YX4xo6W32yHjOboq/navis-AzGM93jXBViM15Gj.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=512,fit=crop/YX4xo6W32yHjOboq/navis-AzGM93jXBViM15Gj.JPG",
+    "alt": "Navis AzGM93jXBViM15Gj"
+   },
+   {
+    "t": "h5",
+    "text": "HON. SETH B. NAVIS"
+   },
+   {
+    "t": "h5",
+    "text": "Sangguniang Bayan Member"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/tugab-YX4j5a1xPJTy9W75.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/tugab-YX4j5a1xPJTy9W75.JPG",
+    "alt": "Tugab YX4j5a1xPJTy9W75"
+   },
+   {
+    "t": "h5",
+    "text": "HON. ELIZABETH B. TUGAB"
+   },
+   {
+    "t": "h5",
+    "text": "Sangguniang Bayan Member"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/lantion-mP4392PO4RsDnlnG.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/lantion-mP4392PO4RsDnlnG.JPG",
+    "alt": "Lantion MP4392PO4RsDnlnG"
+   },
+   {
+    "t": "h5",
+    "text": "HON. MAGTANGGOL N. LANTION"
+   },
+   {
+    "t": "h5",
+    "text": "Sangguniang Bayan Member"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/barnacha-Yle4jq2qPbhkwXzP.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/barnacha-Yle4jq2qPbhkwXzP.JPG",
+    "alt": "Barnacha Yle4jq2qPbhkwXzP"
+   },
+   {
+    "t": "h5",
+    "text": "HON. RODINANTE A. BARNACHA"
+   },
+   {
+    "t": "h5",
+    "text": "Sangguniang Bayan Member"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/burton-Awv8ZDjD7PuXQkqW.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/burton-Awv8ZDjD7PuXQkqW.JPG",
+    "alt": "Burton Awv8ZDjD7PuXQkqW"
+   },
+   {
+    "t": "h5",
+    "text": "HON. GEORGE V. BURTON"
+   },
+   {
+    "t": "h5",
+    "text": "Sangguniang Bayan Member"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/melad-AR019M23b8f9MgaL.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/melad-AR019M23b8f9MgaL.JPG",
+    "alt": "Melad AR019M23b8f9MgaL"
+   },
+   {
+    "t": "h5",
+    "text": "HON. EMERALD D. MELAD"
+   },
+   {
+    "t": "h5",
+    "text": "Sangguniang Bayan Member"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/galvez-YbN4GqnJONC082BW.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/galvez-YbN4GqnJONC082BW.JPG",
+    "alt": "Galvez YbN4GqnJONC082BW"
+   },
+   {
+    "t": "h5",
+    "text": "HON. RONALD S. GALVEZ"
+   },
+   {
+    "t": "h5",
+    "text": "Sangguniang Bayan Member"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/beleno-m7VDL58576cZaG6o.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/beleno-m7VDL58576cZaG6o.JPG",
+    "alt": "Beleno M7VDL58576cZaG6o"
+   },
+   {
+    "t": "h5",
+    "text": "HON. JOEBEL D. BELENO"
+   },
+   {
+    "t": "h5",
+    "text": "Sangguniang Bayan Member"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/geronimo-mnl4eqnvnVi8wzxM.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/geronimo-mnl4eqnvnVi8wzxM.JPG",
+    "alt": "Geronimo Mnl4eqnvnVi8wzxM"
+   },
+   {
+    "t": "h5",
+    "text": "HON. OLIVER T. GERONIMO"
+   },
+   {
+    "t": "h5",
+    "text": "President, Liga ng mga Barangay"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/gines-AE07ea2oOlFrekv0.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/gines-AE07ea2oOlFrekv0.JPG",
+    "alt": "Gines AE07ea2oOlFrekv0"
+   },
+   {
+    "t": "h5",
+    "text": "NOEL JOHN CARLO O. GINES"
+   },
+   {
+    "t": "h5",
+    "text": "Sangguniang kabataan Mun. Fed. (SKMF)"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/taeza-YbN4GqnqkviVLQrv.JPG",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/taeza-YbN4GqnqkviVLQrv.JPG",
+    "alt": "Taeza YbN4GqnqkviVLQrv"
+   },
+   {
+    "t": "h5",
+    "text": "HON. JOSEPH B. TAEZA"
+   },
+   {
+    "t": "h5",
+    "text": "Indigenous People's Mandatory Rep."
+   }
+  ],
+  "bgs": []
+ },
+ "mayors-corner": {
+  "url": "https://nvbayombonglgu.com/mayors-corner/",
+  "title": "Mayor’s Corner - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Mayor’s Corner"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=379,fit=crop/YX4xo6W32yHjOboq/bay-gg-dWxOoNMrGVIB5XED.png",
+    "alt": "Bay Gg DWxOoNMrGVIB5XED"
+   },
+   {
+    "t": "h1",
+    "text": "The Municipal Mayor"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=379,fit=crop/YX4xo6W32yHjOboq/logo-bagong-pilipinas-2-mP439zr486Hn4yqk.png",
+    "alt": "Logo Bagong Pilipinas 2 MP439zr486Hn4yqk"
+   },
+   {
+    "t": "link",
+    "href": "https://www.facebook.com/TGBagasao2025",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=757,fit=crop/YX4xo6W32yHjOboq/tony-1-A3Q7LK3aV4ujWnJr.png",
+    "alt": "Tony 1 A3Q7LK3aV4ujWnJr"
+   },
+   {
+    "t": "h3",
+    "text": "Antonio Sergio G. Bagasao , CPA"
+   },
+   {
+    "t": "h4",
+    "text": "Municipal Mayor"
+   },
+   {
+    "t": "p",
+    "text": "2022 - Present"
+   },
+   {
+    "t": "h3",
+    "text": "Mayor's Message"
+   },
+   {
+    "t": "h3",
+    "text": "Welcome to Bayombong"
+   },
+   {
+    "t": "p",
+    "text": "Decade ago, the Municipality of Bayombong, Nueva Vizcaya and its hard working people has consistently strived and risen to become the premier agricultural town in the Province of Nueva Vizcaya side by side with the local governments trust of commercializing the locality by continuously enticing investors to put up their businesses here, thus greatly contributed immensely to the economic development and progress of the town as we developed from 3rd class status back then to a possible 1st class municipality."
+   },
+   {
+    "t": "h1",
+    "text": "Achievements"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/1-YD0wPy453KiQEX5E.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/1-YD0wPy453KiQEX5E.png",
+    "alt": "1 YD0wPy453KiQEX5E"
+   },
+   {
+    "t": "h4",
+    "text": "7th Government Efficiency\n(2024)"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/plaque-2-AzGNqo1rVxiGoPRo.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/plaque-2-AzGNqo1rVxiGoPRo.png",
+    "alt": "Plaque 2 AzGNqo1rVxiGoPRo"
+   },
+   {
+    "t": "h4",
+    "text": "Seal of Child-friendly Local Governance (2024)"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/plaque-1-d954RL66jjSv0ozy.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/plaque-1-d954RL66jjSv0ozy.png",
+    "alt": "Plaque 1 D954RL66jjSv0ozy"
+   },
+   {
+    "t": "h4",
+    "text": "14th Economic Dynamism\n\n(2024)"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/3-m7Vb7qp4plujropp.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/3-m7Vb7qp4plujropp.png",
+    "alt": "3 M7Vb7qp4plujropp"
+   },
+   {
+    "t": "h4",
+    "text": "21st Overall Most Competitive\n(2024)"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/2-mePJDOL4vot1L334.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/2-mePJDOL4vot1L334.png",
+    "alt": "2 MePJDOL4vot1L334"
+   },
+   {
+    "t": "h4",
+    "text": "30th Government Efficiency\n(2023)"
+   },
+   {
+    "t": "link",
+    "href": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/plaque-3-YNq2vGVMJRSRyRJN.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/YX4xo6W32yHjOboq/plaque-3-YNq2vGVMJRSRyRJN.png",
+    "alt": "Plaque 3 YNq2vGVMJRSRyRJN"
+   },
+   {
+    "t": "h4",
+    "text": "Gawad Kalasag Seal of Excellence Fully Compliant"
+   }
+  ],
+  "bgs": []
+ },
+ "mission-vision": {
+  "url": "https://nvbayombonglgu.com/mission-vision/",
+  "title": "Mission Vision - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Mission Vision"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=768,fit=crop/YX4xo6W32yHjOboq/bay-gg-dWxOoNMrGVIB5XED.png",
+    "alt": "Bay Gg DWxOoNMrGVIB5XED"
+   },
+   {
+    "t": "h2",
+    "text": "OUR MISSION"
+   },
+   {
+    "t": "h6",
+    "text": "\"The Local Government Unit of Bayombong is Strongly Committed to fully develop the municipality as the premier center of education and eco-governance in the region sustained by a vital economy in a safe, healthy and resilient community governed by selfless and competent stakeholder.\""
+   },
+   {
+    "t": "h2",
+    "text": "OUR VISION"
+   },
+   {
+    "t": "h6",
+    "text": "\"Bayombong as a premier center of quality education and eco-governance in the region, sustained by a vital economy in a safe, healthy and resilient community governed by selfless and competent stakeholder.\""
+   }
+  ],
+  "bgs": []
+ },
+ "official-seal-and-symbol": {
+  "url": "https://nvbayombonglgu.com/official-seal-and-symbol/",
+  "title": "Official Seal and Symbol - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Official Seal and Symbol"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=766,fit=crop/YX4xo6W32yHjOboq/bay-gg-dWxOoNMrGVIB5XED.png",
+    "alt": "Bay Gg DWxOoNMrGVIB5XED"
+   },
+   {
+    "t": "h2",
+    "text": "SEAL SYMBOLISM"
+   },
+   {
+    "t": "h3",
+    "text": "Bayombong Municipality Seal Symbolism"
+   },
+   {
+    "t": "li",
+    "text": "Bayanihan/Bagon-bagon:The name “Bayombong” derives from the Gaddang phrase “Bayongyong,” which refers to the long lines of people carrying bamboo water poles, or “bayongyong”. This practice embodies the Filipino value of bayanihan, or community spirit, as people work together to fetch water for their community."
+   },
+   {
+    "t": "li",
+    "text": "Two Rivers:The term “bayongyong” also denotes the confluence of two prominent rivers, a significant geographical feature of the area."
+   },
+   {
+    "t": "li",
+    "text": "Water Carriers:Depicting people carrying water-filled bamboo poles would directly reference the origin of the town’s name and its cultural practices."
+   },
+   {
+    "t": "li",
+    "text": "Bamboo:The use of bamboo as a symbol would signify the natural resources and the historical use of the material for water transport, as noted in the name’s origin."
+   }
+  ],
+  "bgs": []
+ },
+ "clearance-permits": {
+  "url": "https://nvbayombonglgu.com/clearance-permits/",
+  "title": "Online Business Transaction - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Online Business Transaction"
+   },
+   {
+    "t": "h2",
+    "text": "ONLINE TRANSACTIONS"
+   },
+   {
+    "t": "link",
+    "href": "https://www.filipizen.com/partners/nuevavizcaya_bayombong",
+    "text": "Click here"
+   },
+   {
+    "t": "h2",
+    "text": "BUSINESS PERMIT AND LICENSING"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/?p=2649",
+    "text": "Click here"
+   },
+   {
+    "t": "h2",
+    "text": "DOWNLOADABLES"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/?p=2658",
+    "text": "Click here"
+   }
+  ],
+  "bgs": []
+ },
+ "business-permit-and-licensing": {
+  "url": "https://nvbayombonglgu.com/elementor-page-2649/",
+  "title": "Business Permit and Licensing - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Business Permit and Licensing"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=766,fit=crop/YX4xo6W32yHjOboq/bay-gg-dWxOoNMrGVIB5XED.png",
+    "alt": "Bay Gg DWxOoNMrGVIB5XED"
+   },
+   {
+    "t": "h4",
+    "text": "The Official Website of the Municipality of Bayombong, Nueva Vizcaya"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=362,fit=crop/YX4xo6W32yHjOboq/logo-bagong-pilipinas-2-mP439zr486Hn4yqk.png",
+    "alt": "Logo Bagong Pilipinas 2 MP439zr486Hn4yqk"
+   }
+  ],
+  "bgs": []
+ },
+ "downloadables": {
+  "url": "https://nvbayombonglgu.com/elementor-page-2658/",
+  "title": "Downloadables - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Downloadables"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=766,fit=crop/YX4xo6W32yHjOboq/bay-gg-dWxOoNMrGVIB5XED.png",
+    "alt": "Bay Gg DWxOoNMrGVIB5XED"
+   },
+   {
+    "t": "h4",
+    "text": "The Official Website of the Municipality of Bayombong, Nueva Vizcaya"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=362,fit=crop/YX4xo6W32yHjOboq/logo-bagong-pilipinas-2-mP439zr486Hn4yqk.png",
+    "alt": "Logo Bagong Pilipinas 2 MP439zr486Hn4yqk"
+   },
+   {
+    "t": "h2",
+    "text": "DOWNLOADABLE FORMS"
+   },
+   {
+    "t": "h3",
+    "text": "MPDO DOWNLOADBLE FORMS"
+   },
+   {
+    "t": "h3",
+    "text": "Development Permit Application"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1VTAf_lVYDbkZO-RtYn1u30_UQtkmxlAD/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "Click here"
+   },
+   {
+    "t": "h3",
+    "text": "Location Clearance Requirements"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1p4GIsLnD-t25b0BpgjnyuSLj2A3yrqTJ/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "Click here"
+   },
+   {
+    "t": "h3",
+    "text": "Location Clearance Application"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1Q5CSg63ema7obcCJe5CvodNvPffGXnM4/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "Click here"
+   },
+   {
+    "t": "h4",
+    "text": "Preliminary Approval and Location Clearance"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1yK13NUlMKVxwhx-ssNAZW6c3vq3UzION/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "Click here"
+   },
+   {
+    "t": "h3",
+    "text": "Zoning Certification (For Titling)"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1esAZIyaSIz_b5B_h9EiJMXbN97BSCfjT/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "Click here"
+   },
+   {
+    "t": "h3",
+    "text": "Zoning Certification Application"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1R3HfrylxJhn0rSeh6Ig-GwHymqV3wZiL/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "Click here"
+   },
+   {
+    "t": "h3",
+    "text": "MEO DOWNLOADABLE FORMS"
+   },
+   {
+    "t": "h3",
+    "text": "Building Permit Forms"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/drive/folders/1_38fzKEJMQ5ViF7io_N7N6xwBnCaLL99?usp=sharing",
+    "text": "Click here"
+   },
+   {
+    "t": "h3",
+    "text": "MBO DOWNLOADABLE FORMS"
+   },
+   {
+    "t": "h3",
+    "text": "LBP Form No. 2"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/spreadsheets/d/1nV2eRFdtwvaAhxY12PVs_4Dgjz4snszK/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "Click here"
+   },
+   {
+    "t": "h3",
+    "text": "LBP Form No. 3"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/spreadsheets/d/1_W5Da7asMfv4wXpmtywUihkilAXGau6b/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "Click here"
+   },
+   {
+    "t": "h3",
+    "text": "LBP Form No. 4"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/spreadsheets/d/1WNwcTv3aqPdNh6YTtcd_jj790Ffd01YC/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "Click here"
+   },
+   {
+    "t": "h3",
+    "text": "MEEO DOWNLOADABLE FORMS"
+   },
+   {
+    "t": "h3",
+    "text": "Application Form - Market"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/1eZ8dPW6tm4kr5CoIs7vMp48thifgO7qr/view?usp=sharing",
+    "text": "Click here"
+   },
+   {
+    "t": "h3",
+    "text": "Application Form - Cemetery"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/18PPAx6WU4ZDBkTiabGH95X23EiQynRoh/view?usp=sharing",
+    "text": "Click here"
+   }
+  ],
+  "bgs": []
+ },
+ "hrmo": {
+  "url": "https://nvbayombonglgu.com/human-resource-and-management-office/",
+  "title": "Human Resource and Management Office (HRMO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Human Resource and Management Office (HRMO)"
+   },
+   {
+    "t": "h2",
+    "text": "HUMAN RESOURCE AND MANAGEMENT OFFICE"
+   },
+   {
+    "t": "h3",
+    "text": "VISION"
+   },
+   {
+    "t": "h4",
+    "text": "“Bayombong as a Premiere Center of Quality Education and Eco-Governance in the Region, Sustained by a Vital Economy in a Safe, Healthy and Resilient Community Governed by Selfless and Competent Stakeholders.”"
+   },
+   {
+    "t": "h3",
+    "text": "MISSION"
+   },
+   {
+    "t": "h4",
+    "text": "“The Local Government unit of Bayombong is Strongly Committed to Fully Develop the Municipality as the Premiere Center of Quality Education and Eco-Governance in the Region Sustatined by a Vital Economy in a Safe, Healthy and Resilient Community Governed by Selfless and Competent Stakeholders.”"
+   },
+   {
+    "t": "h3",
+    "text": "SERVICE PLEDGE"
+   },
+   {
+    "t": "h4",
+    "text": "“We, the Municipal Officials and Employees of the Municipality of Bayombong, commit to extend quality delivery of the above cited services to the people of Bayombong. Equipped with the values of discipline, courtesy, honesty with the most desired proficiency and team work we pledge to perform with excellence.”"
+   },
+   {
+    "t": "h3",
+    "text": "ORGANIZATIONAL CHART"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/HRMO/HR-%20ORG.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/HRMO/HR-%20ORG.jpg",
+    "alt": "HR %20ORG"
+   },
+   {
+    "t": "h3",
+    "text": "CITIZEN'S CHARTER"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1XF6AmdJZSfOvR5pd_g9YFNRPMuMlWAiu/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICES EMAIL ADDRESS"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/spreadsheets/d/1a9vd1FMYF7ejQMidMUI0r61wkTTdwWbU/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "> Click here <"
+   }
+  ],
+  "bgs": []
+ },
+ "moa": {
+  "url": "https://nvbayombonglgu.com/municipal-accounting-office-moa/",
+  "title": "Municipal Accounting Office (MOA) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Accounting Office (MOA)"
+   }
+  ],
+  "bgs": []
+ },
+ "magro": {
+  "url": "https://nvbayombonglgu.com/municipal-agriculture-office-magro/",
+  "title": "Municipal Agriculture Office (MAGRO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Agriculture Office (MAGRO)"
+   },
+   {
+    "t": "h2",
+    "text": "MUNICIPAL AGRICULTURE OFFICE"
+   },
+   {
+    "t": "h3",
+    "text": "MANDATE"
+   },
+   {
+    "t": "h4",
+    "text": "“Lead in the development of agriculture and fisheries thereby improving the quality of life of farming community, ensuring food sufficiency and stability of municipal economy.“"
+   },
+   {
+    "t": "h3",
+    "text": "VISION"
+   },
+   {
+    "t": "h4",
+    "text": "“A municipality with empowered, productive and dynamic communities thriving in a self-sufficient, climate-adaptive, climate-resilient, sustainable and competitive agricultural systems.“"
+   },
+   {
+    "t": "h3",
+    "text": "MISSION"
+   },
+   {
+    "t": "h4",
+    "text": "“Deliver excellent services to all agricultural elements in the locality through cohesive grassroots coordination, catalytic partnerships, proper implementation of programs and strong adaptation to precision agriculture and latest/locally feasible technologies to achieve holistic development.“"
+   },
+   {
+    "t": "h3",
+    "text": "FUNCTION"
+   },
+   {
+    "t": "h4",
+    "text": "1) Agricultural and Aquacultural Division – major function is to ensure availability of safe food crops, industrial crops and fishery products and by-products.\n\n2) Livestock Division – in-charge in delivery of basic animal husbandry practices and animal health management services to ensure availability of meat and poultry food products.\n\n3) Agricultural and Biosystems Engineering Division – in-charge in the implementation of all agri-fishery infrastructure components of agriculture.\n\n4) Rural-based Organization and Entrepreneurship Division whose function is to develop the capacity and empower all stakeholders in the agricultural industry"
+   },
+   {
+    "t": "h3",
+    "text": "ORGANIZATIONAL CHART"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/2002-PROPOSED-ORGANIZATIONAL-STRUCTURE-scaled.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/2002-PROPOSED-ORGANIZATIONAL-STRUCTURE-scaled.jpg",
+    "alt": "2002 proposed organizational structure"
+   },
+   {
+    "t": "h3",
+    "text": "CITIZEN'S CHARTER"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/1X7n-696MbPWScRp0Zfjh8HKs7QHhvj-d/view?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "PROGRAMS, PROJECTS AND ACTIVTIES"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/107om7mowYZ1R-N_D4J4_ZpfABXkCdLy5/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "ACCOMPLISHMENTS AND SIGNIFICANT ACTIVITIES"
+   },
+   {
+    "t": "link",
+    "href": "https://www.facebook.com/magrobayombong",
+    "text": "FB PAGE"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICE DIRECTORIES"
+   },
+   {
+    "t": "h4",
+    "text": "e-mail address: agribayombong@yahoo.com"
+   },
+   {
+    "t": "h3",
+    "text": "GALLERY"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/MAGRO/gallery.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/MAGRO/gallery.jpg",
+    "alt": "Gallery"
+   }
+  ],
+  "bgs": []
+ },
+ "masso": {
+  "url": "https://nvbayombonglgu.com/municipal-assessors-office-masso/",
+  "title": "Municipal Assessor’s Office (MASSO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Assessor’s Office (MASSO)"
+   },
+   {
+    "t": "h2",
+    "text": "MUNICIPAL ASSESSOR'S OFFICE"
+   },
+   {
+    "t": "h3",
+    "text": "MANDATE"
+   },
+   {
+    "t": "h4",
+    "text": "“As mandated by Republic Act No. 7160, otherwise known as the Local Government Code of 1991, the Local Assessor shall take charge of the discovery, classification, appraisal, assessment and valuation of all Real Properties within its territorial jusrisdiction as the basis for taxation, it includes the preparation, installation and maintenance of a system of tax mapping and records management and the preparation of schedule of market values of the different classes of real property within its territory.”"
+   },
+   {
+    "t": "h3",
+    "text": "VISION"
+   },
+   {
+    "t": "h4",
+    "text": "“To provide a courteous, friendly, fair, honest, equitable, efficient and effective administrative support service to all concerned individual entities and most especially taxpayers our main clientele”"
+   },
+   {
+    "t": "h3",
+    "text": "MISSION"
+   },
+   {
+    "t": "h4",
+    "text": "“To provide the Local Government Unit with additional funds for developmental projects through the systematic method of Real Property Assessment and ensuring the efficient implementation of assessment laws, rules and regulations.”"
+   },
+   {
+    "t": "h3",
+    "text": "THE STAFF"
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Municipal%20Offices/MASSO/masso-staff.avif",
+    "alt": "Masso Staff"
+   },
+   {
+    "t": "h3",
+    "text": "CITIZEN CHARTER"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/spreadsheets/d/1fGJgK2Z_h_czB2HAYNO0f93fFdevkrGD/edit?gid=19577874#gid=19577874",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICE DIRECTORIES:"
+   },
+   {
+    "t": "h4",
+    "text": "Masso.bayombong@yahoo.com"
+   }
+  ],
+  "bgs": []
+ },
+ "mbo": {
+  "url": "https://nvbayombonglgu.com/municipal-budget-office-mbo/",
+  "title": "Municipal Budget Office (MBO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Budget Office (MBO)"
+   },
+   {
+    "t": "h2",
+    "text": "MUNICIPAL BUDGET OFFICE"
+   },
+   {
+    "t": "h3",
+    "text": "MANDATE"
+   },
+   {
+    "t": "h4",
+    "text": "“To achieve, maximize the use of scarce resources and sustain effective local governance by simply using participative approaches focused on infrastructure, health and sanitation, nutrition, agriculture, environment and peace and order”"
+   },
+   {
+    "t": "h3",
+    "text": "VISION"
+   },
+   {
+    "t": "h4",
+    "text": "“Advocate Responsive Good Governance through Effective Allocation and Spending with Measurable Results.”"
+   },
+   {
+    "t": "h3",
+    "text": "MISSION"
+   },
+   {
+    "t": "h4",
+    "text": "“To formulate a balanced budget which is pro-active and result oriented, geared towards effective resource utilization thru improved budget administration and responsive local governance focused on infrastructure, health and sanitation, nutrition, agriculture, environment and peace and order.”"
+   },
+   {
+    "t": "h3",
+    "text": "ORGANIZATIONAL CHART"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/MBO/47f3ff56-53c7-43c9-9961-fb01b87f2a0c.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/MBO/47f3ff56-53c7-43c9-9961-fb01b87f2a0c.jpg",
+    "alt": "47f3ff56 53c7 43c9 9961 Fb01b87f2a0c"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/MBO/ORG-CHART-4-DIVISIONS.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/MBO/ORG-CHART-4-DIVISIONS.jpg",
+    "alt": "ORG CHART 4 DIVISIONS"
+   },
+   {
+    "t": "h3",
+    "text": "CITIZEN'S CHARTER"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/13eADM7o81d5uZTSAE4j4HZyvmfQq_UKX/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "PROGRAM, PROJECTS AND ACTIVTIES"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/drive/folders/1SNCh-RB4aBGCYqVg_KjEvcudPHK_dS_z?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "ACCOMPLISHMENT REPORT"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/drive/folders/1ILfe3hWncHD3uNbK9Vdu0dsBj4EqlWBp?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICE DIRECTORIES"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/MBO/OFFICE%20DIRECTORY_page-0001.jpg?updatedAt=1791777424366",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/MBO/OFFICE%20DIRECTORY_page-0001.jpg?updatedAt=1791777424366",
+    "alt": "OFFICE%20DIRECTORY Page 0001"
+   },
+   {
+    "t": "h3",
+    "text": "DOWNLOADABLE FORMS"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/elementor-page-2658/",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICE GALLERY"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/1BpudhRNPRrN3ZVu1iNXCma1renUseeAr/view?usp=sharing",
+    "text": "> Click here <"
+   }
+  ],
+  "bgs": []
+ },
+ "mbplo": {
+  "url": "https://nvbayombonglgu.com/municipal-bussiness-permit-and-licensing-office/",
+  "title": "Municipal Business Permit and Licensing Office (MBPLO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Business Permit and Licensing Office (MBPLO)"
+   },
+   {
+    "t": "h2",
+    "text": "MUNICIPAL BUSINESS PERMIT AND LICENSING OFFICE"
+   },
+   {
+    "t": "h3",
+    "text": "MANDATE"
+   },
+   {
+    "t": "h4",
+    "text": "“The mandate of the office focuses primarily on the regulation of all local business establishments, Motorized Tricycle-For-Hire, Occupational permits and other related permits and licenses as well as assessment of fees and charges of various establishments.”"
+   },
+   {
+    "t": "h3",
+    "text": "VISION"
+   },
+   {
+    "t": "h4",
+    "text": "“To make Bayombong the most Business-friendly Local Government Unit”"
+   },
+   {
+    "t": "h3",
+    "text": "MISSION"
+   },
+   {
+    "t": "h4",
+    "text": "“For the Business Permit and Licrensing Department to be a leader in providing the highest quality service with prompt, fast honest and courteous service to all clients and to the public in general”"
+   },
+   {
+    "t": "h3",
+    "text": "CITIZEN CHARTER"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1MOnyQ3PcJJBAnl_bANpCXQIv_Eih2ldq/edit",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICE DIRECTORIES:"
+   },
+   {
+    "t": "h4",
+    "text": "bplo.lgubayombong3700@gmail.com"
+   },
+   {
+    "t": "h3",
+    "text": "DOWNLOADABLES:"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/drive/folders/1lJMe6nM6e3Ymscs0x39hHLwjhR4PnWO4",
+    "text": "> Click here <"
+   }
+  ],
+  "bgs": []
+ },
+ "mcro": {
+  "url": "https://nvbayombonglgu.com/municipal-civil-registrars-office-mcro/",
+  "title": "Municipal Civil Registrar’s Office (MCRO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Civil Registrar’s Office (MCRO)"
+   }
+  ],
+  "bgs": []
+ },
+ "mdrrmo": {
+  "url": "https://nvbayombonglgu.com/municipal-disaster-risk-reduction-and-management-office-mdrrmo/",
+  "title": "Municipal Disaster Risk Reduction And Management Office ( MDRRMO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Disaster Risk Reduction And Management Office ( MDRRMO)"
+   }
+  ],
+  "bgs": []
+ },
+ "meo": {
+  "url": "https://nvbayombonglgu.com/municipal-engineering-office-meo/",
+  "title": "Municipal Engineering Office (MEO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Engineering Office (MEO)"
+   },
+   {
+    "t": "h2",
+    "text": "MUNICIPAL ENGINEERING OFFICE"
+   },
+   {
+    "t": "h3",
+    "text": "MANDATE"
+   },
+   {
+    "t": "h4",
+    "text": "“The Municipal Engineering Office is the implementing arm of the Local Government Unit in terms of infrastructure projects and other related functions in the delivery of basic services as mandated in the Local Government Code.”"
+   },
+   {
+    "t": "h4",
+    "text": "“The Municipal Engineer at the same time acts as the Local Building Official because he is the deputized Building Official and is mandated in the implementation P.D. 1096 otherwise known as the National Building Code of the Philippines its Implementing Rules and Regulations and other Referral Codes.”"
+   },
+   {
+    "t": "h3",
+    "text": "OBJECTIVES"
+   },
+   {
+    "t": "h4",
+    "text": "1. To assist in the formulation of office policies relative to the preparation of plans, program of work, techniques, procedures, and relevant practices in coming up with the projects for the socio-economic upliftment of the people, and the progress and development of the municipality;"
+   },
+   {
+    "t": "h4",
+    "text": "2. To assist in providing engineering services and support to all barangays in the municipality in the implementation of public work projects to include surveys, designs, and feasibility studies in order to fast track their implementation for the general welfare of the barangays;"
+   },
+   {
+    "t": "h4",
+    "text": "3. To provide administrative support in the preparation and/or implementation of projects of the municipality by ensuring that all the requirements have been considered and complied with in accordance with the accounting and auditing rules relative to the disbursement of public funds. For this purpose, it is the thrust of this office to streamline and initiative/enhance the efficiency of its personnel in supervising and implementing infrastructure projects of the municipality within a reasonable period of time, taking into consideration that time is of the essence and that the city would benefit more from the early completion of these projects. This office also envisions that all infrastructure projects will be completed within a 60-day period from its conception to completion, with an exception that a longer period of time may be required due to the magnitude of the project;"
+   },
+   {
+    "t": "h4",
+    "text": "4. To conduct staff meetings/conferences with Line Supervisors relative to the implementation of infrastructure projects for the speedy facilitation and completion of the same for this purpose, and to prepare recommendations and/or comments as regards the same for referral to the Municipal Mayor for his information, consideration, and or appropriate action;"
+   },
+   {
+    "t": "h4",
+    "text": "5. To assist in the dissemination of Laws and Ordinances which are relevant to the function of this office towards public service."
+   },
+   {
+    "t": "h3",
+    "text": "VISION"
+   },
+   {
+    "t": "h4",
+    "text": "“The Municipal Engineering Office to be an effective and efficient government agency. “"
+   },
+   {
+    "t": "h3",
+    "text": "MISSION"
+   },
+   {
+    "t": "h4",
+    "text": "“To provide quality infrastructure projects and services responsive to the needs of the constituents of the Municipality of Bayombong. “"
+   },
+   {
+    "t": "h3",
+    "text": "ORGANIZATIONAL CHART"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/MEO/MEO%202026%20PERMANENT%20PERSONNEL_page-0001.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/MEO/MEO%202026%20PERMANENT%20PERSONNEL_page-0001.jpg",
+    "alt": "MEO%202026%20PERMANENT%20PERSONNEL Page 0001"
+   },
+   {
+    "t": "h3",
+    "text": "CITIZEN'S CHARTER"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/drive/folders/1XwvVbIi6CpS3Ejq7frqlTvtaTrutQCqo?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "PROGRAMS, PROJECTS AND ACTIVTIES"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/1RRARxO9znXy61Jc1yX3TPmWyf0qZdbYK/view?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "ACCOMPLISHMENT REPORT"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/drive/folders/1IarGXDgdU2M8jGeKFbO4FqvmcOQK39bh?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICE DIRECTORIES"
+   },
+   {
+    "t": "h4",
+    "text": "MEO\nCP #:09066314237 (Mayors Office #)\nemail:meo_lgubay@yahoo.com or 2022mayorsofficetgb@gmail.com\nOffice Address: Municipal Engineering Office, Second Floor,LGU-DEpEd Bldg.,National Road, Brgy. DMM, Bayombong, N.V."
+   },
+   {
+    "t": "h4",
+    "text": "OBO\nCP #:09171776302\nemail:buildingpermitmeo@gmail.com\nOffice Address: Building Permit Section, Second Floor,LGU-DEpEd Bldg.,National Road, Brgy. DMM, Bayombong, N.V."
+   },
+   {
+    "t": "h4",
+    "text": "DOWNLOADABLE FORMS"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/elementor-page-2658/",
+    "text": "> Click here <"
+   }
+  ],
+  "bgs": []
+ },
+ "meeo": {
+  "url": "https://nvbayombonglgu.com/municipal-economic-enterprise-office-meeo/",
+  "title": "Municipal Economic Enterprise Office (MEEO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Economic Enterprise Office (MEEO)"
+   },
+   {
+    "t": "h2",
+    "text": "MUNICIPAL ECONOMIC ENTERPRISE OFFICE"
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/MEEO/MEEO%20Logo.png",
+    "alt": "MEEO%20Logo"
+   },
+   {
+    "t": "h3",
+    "text": "MANDATE"
+   },
+   {
+    "t": "h4",
+    "text": "“The Municipal Economic Enterprise Office aims to establish, develop, operate, maintain and manage sustainable municipal economic enterprises to generate revenue and enhance the delivery of public services pursuant to the economic and social objectives of the Municipality.”"
+   },
+   {
+    "t": "h3",
+    "text": "VISION"
+   },
+   {
+    "t": "h4",
+    "text": "“The MEEO aims to provide wider access to affordable goods and services and be a means to augment the local government unit’s revenues.”"
+   },
+   {
+    "t": "h3",
+    "text": "MISSION"
+   },
+   {
+    "t": "h4",
+    "text": "“To contribute to the sustainable development and quality service goals of the local government unit.”"
+   },
+   {
+    "t": "h3",
+    "text": "DUTIES AND FUNCTION"
+   },
+   {
+    "t": "h4",
+    "text": "Under Municipal Ordinance No. 2020-002 of the Local Government Unit of Bayombong, Nueva Vizcaya, the following are the duties and functions of the Municipal Economic Enterprise Office:"
+   },
+   {
+    "t": "h4",
+    "text": "1. Exercise managerial control over the operations of various economic enterprise as well as its support services;\n2. Advise the Local Chief Executive and other special bodies that may thereafter be legally constituted on all matters involving economic enterprise development;\n3. Develop policies and formulate rules and regulations, standards and procedures to improve and enhance revenue generation based on sound financial concept and principles for adequate delivery of services, subject to the approval of the Sangguniang Bayan;\n4. Prepare the annual budget of each economic enterprise and the department as a whole; and\n5. Exercise such other powers and perform such other duties and functions as may be prescribed by law or ordinance incidental and necessary thereto."
+   },
+   {
+    "t": "h3",
+    "text": "OPERATING ECONOMIC ENTERPRISE"
+   },
+   {
+    "t": "h4",
+    "text": "1. Public Market"
+   },
+   {
+    "t": "h4",
+    "text": "2. Public Cemetery"
+   },
+   {
+    "t": "h4",
+    "text": "3. Public Slaughterhouse"
+   },
+   {
+    "t": "h4",
+    "text": "4. Other Civic Facilities"
+   },
+   {
+    "t": "h3",
+    "text": "ORGANIZATIONAL CHART"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/MEEO/MEEO%20CHART%202026_page-0001.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/MEEO/MEEO%20CHART%202026_page-0001.jpg",
+    "alt": "MEEO%20CHART%202026 Page 0001"
+   },
+   {
+    "t": "h3",
+    "text": "MEEO ORDINANCE"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/1ZoSg1FRGPWSGEV3WQ3933ha7iuQ12dYb/view?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "MEEO FEES AND CHARGES"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/1vB8W0FAtb2O9srubiJ7oaGAB7TW9VLut/view?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "PROGRAM, PROJECTS AND ACTIVTIES"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/1Ub5zOxJe7MEQzwUAwu-NwZrTOfCL97sR/view?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "ACCOMPLISHMENT REPORT"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/1VcOvopKaN_WP4uSvT7_lWvrHT84oL48r/view?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "ANNUAL FINANCIAL SELF-SUFFICIENCY REPORT"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/drive/folders/1WsZYuc5tYxOSfpPJ7Qx4dC1BPho6fse3?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICE DIRECTORIES"
+   },
+   {
+    "t": "h4",
+    "text": "Email Address: meeo.bayombong@gmail.com"
+   },
+   {
+    "t": "h3",
+    "text": "DOWNLOADABLE FORMS"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/elementor-page-2658/",
+    "text": "> Click here <"
+   }
+  ],
+  "bgs": []
+ },
+ "menro": {
+  "url": "https://nvbayombonglgu.com/municipal-environment-and-nature-resources-office-menro/",
+  "title": "Municipal Environment And Nature Resources Office (MENRO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Environment And Nature Resources Office (MENRO)"
+   }
+  ],
+  "bgs": []
+ },
+ "mgso": {
+  "url": "https://nvbayombonglgu.com/municipal-general-service-office-mgso/",
+  "title": "Municipal General Service Office (MGSO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal General Service Office (MGSO)"
+   }
+  ],
+  "bgs": []
+ },
+ "mho": {
+  "url": "https://nvbayombonglgu.com/municipal-health-office-mho/",
+  "title": "Municipal Health Office (MHO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Health Office (MHO)"
+   }
+  ],
+  "bgs": []
+ },
+ "mayors-office": {
+  "url": "https://nvbayombonglgu.com/municipal-mayors-office/",
+  "title": "Municipal Mayor’s Office - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Mayor’s Office"
+   }
+  ],
+  "bgs": []
+ },
+ "mpdo": {
+  "url": "https://nvbayombonglgu.com/municipal-planning-development-office-mpdo/",
+  "title": "Municipal Planning & Development Office (MPDO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Planning & Development Office (MPDO)"
+   },
+   {
+    "t": "h3",
+    "text": "MUNICIPAL PLANNING & DEVELOPMENT OFFICE"
+   },
+   {
+    "t": "h3",
+    "text": "MANDATE"
+   },
+   {
+    "t": "h4",
+    "text": "“To formulate Integrated, Economic, Social, Physical, and Other Development Plans and Policies for consideration of the Local Government Development Council; conduct of continuing studies, researches, and trainig programs necessary to evolve plans and programs for implementation; Integrate and coordinate all sectoral plans and studies undertaken by the different group or agencies; prepare comprehensive plans and other development planning documents for the consideration of the LDC.”"
+   },
+   {
+    "t": "h3",
+    "text": "VISION"
+   },
+   {
+    "t": "h4",
+    "text": "“Towards effective and sustainable planning for Bayombong’s Progress and advancement.”"
+   },
+   {
+    "t": "h3",
+    "text": "MISSION"
+   },
+   {
+    "t": "h4",
+    "text": "“Initiate the participatory formulation, coordination and integration of effective and comprehensive development plans, analyze income and expenditure patterns, provides efficient and reliable information, conduct researches and continuing studies for projects, planning, monitor and evaluate the implementation of programs and projects with feed backing mechanism in support to the LGU Vision.”"
+   },
+   {
+    "t": "h4",
+    "text": "ORGANIZATIONAL OUTCOME"
+   },
+   {
+    "t": "h4",
+    "text": "“Develop a picture for the future and setting a clear goals for the Municipality of Bayombong.”"
+   },
+   {
+    "t": "h4",
+    "text": "ORGANIZATIONAL CHART"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/MPDO/Organizational%20chart.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/MPDO/Organizational%20chart.png",
+    "alt": "Organizational%20chart"
+   },
+   {
+    "t": "h3",
+    "text": "THE STAFF"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/MPDO/image.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/MPDO/image.png",
+    "alt": "Image"
+   },
+   {
+    "t": "h3",
+    "text": "CITIZEN CHARTER"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1_U4FmYcM9mbo6h5kXt3_tq3IaQ3EpOtl/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "PROGRAMS, PROJECTS AND ACTIVITIES"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/10aBuUI7VLTs0oB4eKaPHCy17WnLycPct/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "ACCOMPLISHMENT REPORT"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/drive/folders/1ZAKaGqfGy8-8wCyZ2VYWuapmAqPgj9GX?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICE DIRECTORIES"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/MPDO/MPDO%20Directory.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/MPDO/MPDO%20Directory.png",
+    "alt": "MPDO%20Directory"
+   },
+   {
+    "t": "h4",
+    "text": "DOWNLOADABLE FORMS"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/elementor-page-2658/",
+    "text": "> Click here <"
+   }
+  ],
+  "bgs": []
+ },
+ "mswd": {
+  "url": "https://nvbayombonglgu.com/municipal-social-welfare-devt-office-mswd/",
+  "title": "Municipal Social Welfare Dev’t Office (MSWD) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Social Welfare Dev’t Office (MSWD)"
+   }
+  ],
+  "bgs": []
+ },
+ "mto": {
+  "url": "https://nvbayombonglgu.com/municipal-treasurer-office-mto/",
+  "title": "Municipal Treasurer Office (MTO) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Municipal Treasurer Office (MTO)"
+   }
+  ],
+  "bgs": []
+ },
+ "osca": {
+  "url": "https://nvbayombonglgu.com/osca/",
+  "title": "Office for Senior Citizens Affairs (OSCA) - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Office for Senior Citizens Affairs (OSCA)"
+   },
+   {
+    "t": "h2",
+    "text": "OFFICE FOR SENIOR CITIZENS AFFAIRS"
+   },
+   {
+    "t": "h3",
+    "text": "MANDATE"
+   },
+   {
+    "t": "h4",
+    "text": "“The Office of the Senior Citizens Affairs (OSCA) in the Philippines is a local government office mandated to serve senior citizens. It was established in every city/municipality under Section 6 of RA 9994 to be responsible for registering senior citizens, facilitating access to various benefits, such as discounts and PhilHealth coverage, planning and monitoring yearly work programs; maintaining and updating the list of senior citizens, issuing individual senior citizen identification cards free of charge; serving as an information and liaison center; monitoring compliance with senior citizen privileges; reporting violations; assisting in complaints; and establishing linkages with accredited NGOs, people’s organizations, and barangays.“"
+   },
+   {
+    "t": "h3",
+    "text": "VISION"
+   },
+   {
+    "t": "h4",
+    "text": "“To provide opportunities of empowerment, self-reliance, sustainable health care, rehabilitation and dignified ageing of Senior Citizens.“"
+   },
+   {
+    "t": "h3",
+    "text": "MISSION"
+   },
+   {
+    "t": "h4",
+    "text": "“To extend maximum services and benefits of Senior Citizens geared towards more meaningful and enjoyable life in their twilight years.“"
+   },
+   {
+    "t": "h3",
+    "text": "FUNCTIONS & SERVICES"
+   },
+   {
+    "t": "h3",
+    "text": "A. FUNCTIONS"
+   },
+   {
+    "t": "h4",
+    "text": "a) To plan, implement and monitor yearly work programs in pursuance of the objectives of RA 9994;"
+   },
+   {
+    "t": "h4",
+    "text": "b) To draw up a list of available and required services which can be provided by the senior citizens;"
+   },
+   {
+    "t": "h4",
+    "text": "c) To maintain and regularly update on a quarterly basis the list of senior citizens and to issue national individual identification cards, free of charge, which shall be valid anywhere in the country;"
+   },
+   {
+    "t": "h4",
+    "text": "d) To serve as a general information and liaison center for senior citizens;"
+   },
+   {
+    "t": "h4",
+    "text": "e) To monitor compliance of the provisions of RA 9994 particularly the grant of special discounts and privileges to senior citizens;"
+   },
+   {
+    "t": "h4",
+    "text": "f) To report to the Mayor, any individual, establishments, business entity, institutions or agency found violating any provision of RA 9994;"
+   },
+   {
+    "t": "h4",
+    "text": "g) To assist the senior citizens in filing complaints or charges against any individual, establishments, business entity, institution, or agency refusing to comply with the privileges under RA 9994 before the Department of Justice (DOJ), The Provincial Prosecutor’s Office, the regional or the municipal trial court, the municipal trial court in cities, or the municipal circuit trial court."
+   },
+   {
+    "t": "h3",
+    "text": "B. SERVICES"
+   },
+   {
+    "t": "h4",
+    "text": "1. Administrative and Registration Services"
+   },
+   {
+    "t": "h4",
+    "text": "– Issuance of Identification: Maintains a regularly updated registry of senior citizens and issues nationally uniform Senior Citizen ID cards and purchase booklets, which are free of charge and valid nationwide.\n\n– Data Management: Regularly updates the database to facilitate social pension programs, including enrollment, cancellation, and data correction."
+   },
+   {
+    "t": "h4",
+    "text": "2. Program Planning and Implementation"
+   },
+   {
+    "t": "h4",
+    "text": "– Annual Work Programs: Leads the planning and implementation of yearly programs and activities designed to protect the welfare of the elderly.\n\n– Social Services: Facilitates various services such as death benefit assistance in the amount of P2,000.00 shall be given to the nearest surviving relative of a deceased senior citizen. The Social Pension Program for indigent seniors, RA 11916 which amended RA 9994, institutionalized a one hundred percent (100%) increase in the monthly social pension for indigent seniors from Php 500 to Php 1,000.00. Localized Social Pension was proposed by the LGU of Bayombong through an ordinance providing an amount of P 300.00 per beneficiary per month to an initial maximum beneficiary of 800 senior citizens."
+   },
+   {
+    "t": "h4",
+    "text": "Facilitates services to senior citizens who are;\n\n– RA 11982 – An act granting benefits to Filipino Octogenarians and Nonagenarians or those senior citizens reaching ages 80, 85, 90, 95, to be eligible for a Php 10,000.00 cash gift from the national government through the DSWD.\n\n– RA 10868 Otherwise known as “CENTENARIAN ACT OF 2016” is an act honoring and granting additional benefits and privileges to Filipino Centenarians or those reaching 100 years old shall receive Php 100,000.00 cash gift from the national government through the DSWD."
+   },
+   {
+    "t": "h4",
+    "text": "– Elderly Filipino Week (October 1–7): This is a mandated national celebration where OSCA is tasked to coordinate with MSWDO localized activities—such as medical missions, health and wellness programs, and cultural events—that align with the theme set by the National Commission of Senior Citizens (NCSC).\n\n– Christmas Program: This typically involves the planning and distribution of “Christmas Bonuses” or gift packs (e.g., rice vouchers or cash gifts). It requires OSCA to prepare and certify a master list of registered seniors, coordinate with the City/Municipal Social Welfare Office (MSWDO), and secure approval from the Mayor and Council.\n\n– Resource Mapping: Identifies available services that can be provided by senior citizens to encourage their continued contribution to nation-building."
+   },
+   {
+    "t": "h4",
+    "text": "3. Monitoring and Enforcement"
+   },
+   {
+    "t": "h4",
+    "text": "– Compliance Monitoring: Ensures that business establishments, government agencies, and other entities grants the mandated 20% discount and VAT exemptions, if applicable on the sale of the following goods and services from all establishments, for the exclusive use and enjoyment or availment of the senior citizen"
+   },
+   {
+    "t": "h4",
+    "text": "– Violation Reporting: To report to the Mayor, any individual, establishments, business entity, institutions or agency found violating any provision of RA 9994."
+   },
+   {
+    "t": "h4",
+    "text": "– Legal Assistance: Assist senior citizens in filing formal complaints or charges against any individual, establishments, business entity, institution, or agency refusing to comply with the privileges under RA 9994 before the Department of Justice (DOJ), The Provincial Prosecutor’s Office, the regional or the municipal circuit trial court."
+   },
+   {
+    "t": "h4",
+    "text": "4. Liaison and Linkages"
+   },
+   {
+    "t": "h4",
+    "text": "– Information Center: Serves as a general information and liaison hub to address inquiries and needs of the elderly sector.\n\n– Stakeholder Coordination: Establishes linkages with accredited NGOs, People’s Organizations (POs), barangays and the barangay-level senior citizen associations to ensure grassroots service delivery.\n\n– Government Integration: The Office of the Mayor shall exercise supervision over the OSCA relative to their plans, activities and programs for the senior citizens and collaborates with the Municipal Social Welfare and Development Office (MSWDO)."
+   },
+   {
+    "t": "h4",
+    "text": "5. Integrated Oversight & Digitalization"
+   },
+   {
+    "t": "h4",
+    "text": "– NCSC Oversight: While remaining an LGU office, OSCA increasingly coordinates with the National Commission of Senior Citizens (NCSC), which was transferred to the DSWD in late 2025 to streamline service delivery."
+   },
+   {
+    "t": "h4",
+    "text": "– National Registry: In 2026, OSCA offices are prioritized to assist seniors in registering with the NCSC’s online database, which is a prerequisite for accessing many national-level benefits."
+   },
+   {
+    "t": "h3",
+    "text": "ORGANIZATIONAL CHART"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/OSCA/ORG%20CHART.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/OSCA/ORG%20CHART.png",
+    "alt": "ORG%20CHART"
+   },
+   {
+    "t": "h3",
+    "text": "CITIZEN'S CHARTER"
+   },
+   {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/1huZ5yJIsS3Z7zXc6dAYtabFZC24J9zWN/view?usp=sharing",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h3",
+    "text": "PROGRAMS, PROJECTS AND ACTIVTIES"
+   },
+   {
+    "t": "h4",
+    "text": "A. Registration and Identification\n• Senior Citizen registration and issuance of national individual Senior Citizen ID\n• Updating and verification of senior citizen records\n• Maintenance of an updated senior citizen database/list"
+   },
+   {
+    "t": "h4",
+    "text": "B. Information, Assistance and Referral\n• Information on rights, benefits, discounts, privileges, and available services\n• Assistance and referral of concerns to appropriate offices/agencies\n• Assistance in complaints involving denial of senior citizen privileges"
+   },
+   {
+    "t": "h4",
+    "text": "C. Coordination and Linkages\n• Coordination with barangays and registered senior citizen organizations\n• Coordination with MSWD/MSWDO and other concerned offices\n• Linkages with accredited NGOs, POs, and government agencies"
+   },
+   {
+    "t": "h4",
+    "text": "D. Programs and Activities\n• Health and wellness activities\n• Social, cultural, educational, and livelihood activities\n• Senior citizen consultations, meetings, and orientations\n• Assistance during authorized benefit/payout and service activities\n• Celebration of senior citizen-related events (General Assembly, Elderly Week Celebration, Christmas Program)\n• Other LGU programs benefiting senior citizens"
+   },
+   {
+    "t": "h3",
+    "text": "ACCOMPLISHMENT REPORT"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1rllJoYY9wh0kJUTlIcMcYH_y86FXVycc/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "> Click here <"
+   },
+   {
+    "t": "h4",
+    "text": "RELEVANT ISSUANCES, GUIDELINES AND DOWNLOADABLE FORMS/ DOCUMENTS"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/document/d/1rllJoYY9wh0kJUTlIcMcYH_y86FXVycc/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": ">Click here<"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICE DIRECTORIES"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/OSCA/Office%20Directories.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/OSCA/Office%20Directories.png",
+    "alt": "Office%20Directories"
+   },
+   {
+    "t": "h3",
+    "text": "GALLERY"
+   },
+   {
+    "t": "h3",
+    "text": "SENIOR CITIZEN ID REGISTRATION AND ISSUANCE"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture1.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture1.jpg",
+    "alt": "picture1"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture2.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture2.jpg",
+    "alt": "picture2"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture3.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture3.jpg",
+    "alt": "picture3"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture4.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture4.jpg",
+    "alt": "picture4"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture5.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture5.jpg",
+    "alt": "picture5"
+   },
+   {
+    "t": "h3",
+    "text": "EXPANDED CENTENARIANS’ ASSISTANCE"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture6.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture6.jpg",
+    "alt": "picture6"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture7.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture7.jpg",
+    "alt": "picture7"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture8.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture8.jpg",
+    "alt": "picture8"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture9.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture9.jpg",
+    "alt": "picture9"
+   },
+   {
+    "t": "h3",
+    "text": "SOCIAL PENSION ASSISTANCE"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture12.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture12.jpg",
+    "alt": "picture12"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture13.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture13.jpg",
+    "alt": "picture13"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture14.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture14.jpg",
+    "alt": "picture14"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture15.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture15.jpg",
+    "alt": "picture15"
+   },
+   {
+    "t": "h3",
+    "text": "RA 9994 ORIENTATION"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture16.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture16.jpg",
+    "alt": "picture16"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture17-e1791340326457.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture17-e1791340326457.jpg",
+    "alt": "picture17"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture18.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture18.jpg",
+    "alt": "picture18"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture19.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture19.jpg",
+    "alt": "picture19"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture20.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture20.jpg",
+    "alt": "picture20"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture21.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture21.jpg",
+    "alt": "picture21"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture22.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture22.jpg",
+    "alt": "picture22"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture23.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture23.jpg",
+    "alt": "picture23"
+   },
+   {
+    "t": "h3",
+    "text": "BARANGAY COORDINATION MEETING (UPDATING MASTERLIST & DATABASE)"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture24.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture24.jpg",
+    "alt": "picture24"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture25.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture25.jpg",
+    "alt": "picture25"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture26.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture26.jpg",
+    "alt": "picture26"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture27.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture27.jpg",
+    "alt": "picture27"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture28.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture28.jpg",
+    "alt": "picture28"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture29.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture29.jpg",
+    "alt": "picture29"
+   },
+   {
+    "t": "h3",
+    "text": "GENERAL ASSEMBLY - ELECTION OF FEDERATION OF SENIOR CITIZENS ASSOCIATION BAYOMBOMBONG CHAPTER INCORPORATED (FSCABCI) OFFICERS"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture30.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture30.jpg",
+    "alt": "picture30"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture31.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture31.jpg",
+    "alt": "picture31"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture32.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture32.jpg",
+    "alt": "picture32"
+   },
+   {
+    "t": "h3",
+    "text": "NEW ELECTED FSCABCI OFFICERS C.Y. 2026"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/OSCA/GENERAL%20ASSEMBLY%20-%20ELECTION%20OF%20FEDERATION%20OF%20SENIOR%20CITIZENS%20ASSOCIATION%20BAYOMBOMBONG%20CHAPTER%20INCORPORATED%20(FSCABCI)%20OFFICERS/NEW%20ELECTED%20FSCABCI%20OFFICERS%20C.Y.%202026/Picture35.jpg?updatedAt=1791344683991",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/OSCA/GENERAL%20ASSEMBLY%20-%20ELECTION%20OF%20FEDERATION%20OF%20SENIOR%20CITIZENS%20ASSOCIATION%20BAYOMBOMBONG%20CHAPTER%20INCORPORATED%20(FSCABCI)%20OFFICERS/NEW%20ELECTED%20FSCABCI%20OFFICERS%20C.Y.%202026/Picture35.jpg?updatedAt=1791344683991",
+    "alt": "Picture35"
+   },
+   {
+    "t": "h3",
+    "text": "ELDERLY WEEK CELEBRATION (MEDICAL MISSION & CORONATION PAGEANT SEARCH FOR BEST LOLA & LOLO 2025)"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture36.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture36.jpg",
+    "alt": "picture36"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture37.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture37.jpg",
+    "alt": "picture37"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture38.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture38.jpg",
+    "alt": "picture38"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture39.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture39.jpg",
+    "alt": "picture39"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture40.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture40.jpg",
+    "alt": "picture40"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture41.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture41.jpg",
+    "alt": "picture41"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture42.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture42.jpg",
+    "alt": "picture42"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture43.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture43.jpg",
+    "alt": "picture43"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture44.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture44.jpg",
+    "alt": "picture44"
+   },
+   {
+    "t": "h3",
+    "text": "CHRISTMAS PROGRAM"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture45.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture45.jpg",
+    "alt": "picture45"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture46.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture46.jpg",
+    "alt": "picture46"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture47.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture47.jpg",
+    "alt": "picture47"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture48.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture48.jpg",
+    "alt": "picture48"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture49.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture49.jpg",
+    "alt": "picture49"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture50.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture50.jpg",
+    "alt": "picture50"
+   },
+   {
+    "t": "h3",
+    "text": "PARTNERSHIPS, COORDINATION AND INTER-AGENCY ACTIVITIES"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture51.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture51.jpg",
+    "alt": "picture51"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture52.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture52.jpg",
+    "alt": "picture52"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture53.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture53.jpg",
+    "alt": "picture53"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture54.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture54.jpg",
+    "alt": "picture54"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture55.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture55.jpg",
+    "alt": "picture55"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture56.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture56.jpg",
+    "alt": "picture56"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture57.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture57.jpg",
+    "alt": "picture57"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture58.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture58.jpg",
+    "alt": "picture58"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture59.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture59.jpg",
+    "alt": "picture59"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture60.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture60.jpg",
+    "alt": "picture60"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture61.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture61.jpg",
+    "alt": "picture61"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture62.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture62.jpg",
+    "alt": "picture62"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture63.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture63.jpg",
+    "alt": "picture63"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture64.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture64.jpg",
+    "alt": "picture64"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture65.jpg",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://nvbayombonglgu.com/wp-content/uploads/2026/10/Picture65.jpg",
+    "alt": "picture65"
+   }
+  ],
+  "bgs": []
+ },
+ "tourism": {
+  "url": "https://nvbayombonglgu.com/tourism/",
+  "title": "Tourism - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Tourism"
+   },
+   {
+    "t": "text",
+    "text": "HOME"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism-about/",
+    "text": "ABOUT"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourist-attractions/",
+    "text": "TOURIST ATTRACTIONS"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/festival-events/",
+    "text": "FESTIVALS"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/travel-info/",
+    "text": "TRAVEL INFO"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/?p=3849",
+    "text": "FOOD & DINING"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "GALLERY"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism-accomodations/",
+    "text": "ACCOMODATIONS"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "NEWS"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "SERVICES"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "RESOURCES"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "STATISTICS"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "FEEDBACK & INQUIRY"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "TRANSPARENCY & GOVERNANCE"
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/IMAGES/tourismlogo.png?updatedAt=1790560616139",
+    "alt": "Tourismlogo"
+   },
+   {
+    "t": "h1",
+    "text": "BAYOMBONG"
+   },
+   {
+    "t": "h2",
+    "text": "Discover the Heart of Nueva Vizcaya"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "EXPLORE ATTRACTIONS"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "PLAN YOUR VISIT"
+   },
+   {
+    "t": "h4",
+    "text": "Message from Mayor"
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/IMAGES/love-philippines-seeklogo.png?updatedAt=1790560616006",
+    "alt": "Love Philippines Seeklogo"
+   }
+  ],
+  "bgs": []
+ },
+ "contact": {
+  "url": "https://nvbayombonglgu.com/contact/",
+  "title": "Contact - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Contact"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=766,fit=crop/YX4xo6W32yHjOboq/bay-gg-dWxOoNMrGVIB5XED.png",
+    "alt": "Bay Gg DWxOoNMrGVIB5XED"
+   },
+   {
+    "t": "h4",
+    "text": "The Official Website of the Municipality of Bayombong, Nueva Vizcaya"
+   },
+   {
+    "t": "img",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=362,fit=crop/YX4xo6W32yHjOboq/logo-bagong-pilipinas-2-mP439zr486Hn4yqk.png",
+    "alt": "Logo Bagong Pilipinas 2 MP439zr486Hn4yqk"
+   },
+   {
+    "t": "h2",
+    "text": "Contact us"
+   },
+   {
+    "t": "h2",
+    "text": "Location Map"
+   },
+   {
+    "t": "iframe",
+    "src": "https://maps.google.com/maps?q=Municipal%20Hall%20of%20Bayombong&t=m&z=15&output=embed&iwloc=near"
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/Contact%20Page/Contact_att.afo5ntbttasxwcw5u602g02ypsrmdvrv49qbcxqakry-Aq2GyDKM1oTzK2Qn.avif?updatedAt=1790560996259",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Contact%20Page/Contact_att.afo5ntbttasxwcw5u602g02ypsrmdvrv49qbcxqakry-Aq2GyDKM1oTzK2Qn.avif?updatedAt=1790560996259",
+    "alt": "Contact Att.afo5ntbttasxwcw5u602g02ypsrmdvrv49qbcxqakry Aq2GyDKM1oTzK2Qn"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICE ADDRESS"
+   },
+   {
+    "t": "h3",
+    "text": "Municipal Compound, Barangay Don Mariano Marcos, Bayombong, Nueva Vizcaya"
+   },
+   {
+    "t": "h3",
+    "text": "SOCIAL MEDIA"
+   },
+   {
+    "t": "link",
+    "href": "https://www.facebook.com/LGUBAYOMBONGNV/",
+    "text": "> LGU Bayombong FB Page <"
+   },
+   {
+    "t": "h3",
+    "text": "OFFICES EMAIL ADDRESS"
+   },
+   {
+    "t": "link",
+    "href": "https://docs.google.com/spreadsheets/d/1a9vd1FMYF7ejQMidMUI0r61wkTTdwWbU/edit?usp=sharing&ouid=111916731508170929510&rtpof=true&sd=true",
+    "text": "> Click here <"
+   }
+  ],
+  "bgs": []
+ },
+ "tourism-about": {
+  "url": "https://nvbayombonglgu.com/tourism-about/",
+  "title": "Tourism About - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Tourism About"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism/",
+    "text": "Home"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "About"
+   },
+   {
+    "t": "h2",
+    "text": "About Bayombong"
+   },
+   {
+    "t": "h5",
+    "text": "Discover the rich history, vibrant culture, and unique heritage of Nueva Vizcaya's capital municipality"
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/IMAGES/Ph_locator_nueva_vizcaya_bayombong.png?updatedAt=1790560615973",
+    "alt": "Ph Locator Nueva Vizcaya Bayombong"
+   },
+   {
+    "t": "h3",
+    "text": "Our Heritage"
+   },
+   {
+    "t": "p",
+    "text": "Bayombong, officially the Municipality of Bayombong, is the capital of Nueva Vizcaya province in the Philippines. Located in the scenic Cagayan Valley region, it serves as the province’s center of commerce, education, and governance.\n\nThe municipality’s name comes from the Gaddang word “Bayongyong,” meaning “confluence of rivers,” reflecting its strategic location where waterways meet. Founded in 1739, Bayombong has a rich colonial history and has evolved into a progressive municipality while preserving its cultural heritage.\n\nToday, Bayombong is known for its educational institutions, tourists attractions, agricultural products, and warm community spirit. The municipality offers visitors a unique blend of natural beauty, historical sites, and modern amenities."
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/history-and-cultural-heritage/",
+    "text": "History and cultural heritage"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/geography-and-location-map/",
+    "text": "Geography and location map"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/demographic-and-economic-profile/",
+    "text": "Demographic and economic profile"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism-mission-vision/",
+    "text": "Municipal vision and tourism mission"
+   }
+  ],
+  "bgs": []
+ },
+ "tourist-attractions": {
+  "url": "https://nvbayombonglgu.com/tourist-attractions/",
+  "title": "Tourist Attractions - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Tourist Attractions"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism/",
+    "text": "Home"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "Tourist Attractions"
+   },
+   {
+    "t": "h2",
+    "text": "TOURIST ATTRACTIONS"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/banganhillPOP.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/Bangan%20Hill.jpg",
+    "alt": "Bangan%20Hill"
+   },
+   {
+    "t": "figcaption",
+    "text": "BANGAN HILL"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/CATHEDRALpop.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/CATHEDRAL.jpg",
+    "alt": "CATHEDRAL"
+   },
+   {
+    "t": "figcaption",
+    "text": "ST. DOMINIC CATHEDRAL"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/museumPOP.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/MUSEUM.jpg",
+    "alt": "MUSEUM"
+   },
+   {
+    "t": "figcaption",
+    "text": "NUEVA VIZCAYA PEOPLE'S MUSEUM & LIBRARY"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/BANSINGpop.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/Bansing%20Falls%20-%20Copy.jpg",
+    "alt": "Bansing%20Falls%20 %20Copy"
+   },
+   {
+    "t": "figcaption",
+    "text": "BANSING FALLS"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/vizkawaPOP.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/Wellness%20Farm.jpg",
+    "alt": "Wellness%20Farm"
+   },
+   {
+    "t": "figcaption",
+    "text": "NUEVA VIZKAWA WELLNESS FARM"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/CASATpop.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/Casat%20Falls%20-%20Copy.jpg",
+    "alt": "Casat%20Falls%20 %20Copy"
+   },
+   {
+    "t": "figcaption",
+    "text": "CASAT FALLS"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/COURAGEpop.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/COURAGE.png",
+    "alt": "COURAGE"
+   },
+   {
+    "t": "figcaption",
+    "text": "COURAGE MOUNTAIN INTEGRATED FARM"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/elcieloPOP.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/El%20Cielo%20Flower%20Farm.jpg",
+    "alt": "El%20Cielo%20Flower%20Farm"
+   },
+   {
+    "t": "figcaption",
+    "text": "EL CIELO FLOWER FARM & RESORT"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/ROCELSpop.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/ROCELS-copy.jpg",
+    "alt": "ROCELS Copy"
+   },
+   {
+    "t": "figcaption",
+    "text": "ROCEL'S FARM"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/paitanPOP.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/Paitan%20Flower%20Farm.jpg",
+    "alt": "Paitan%20Flower%20Farm"
+   },
+   {
+    "t": "figcaption",
+    "text": "PAITAN FLOWER FARM"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/RIZALpop.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/RIZAL.png",
+    "alt": "RIZAL"
+   },
+   {
+    "t": "figcaption",
+    "text": "RIZAL SHRINE"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/CABUAANpop.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/CABUAAN.png",
+    "alt": "CABUAAN"
+   },
+   {
+    "t": "figcaption",
+    "text": "CABUAAN FALLS"
+   },
+   {
+    "t": "link",
+    "href": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/macababbadsPOP.png",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://pub-010333d28dfc4859aa08e0b551a65141.r2.dev/Tourist%20Attractions/macababbads.png",
+    "alt": "Macababbads"
+   },
+   {
+    "t": "figcaption",
+    "text": "MACABABBAD'S AGRITOURISM PARK"
+   }
+  ],
+  "bgs": []
+ },
+ "festival-events": {
+  "url": "https://nvbayombonglgu.com/festival-events/",
+  "title": "Festival & Events - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Festival & Events"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism/",
+    "text": "Home"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "Festival & Events"
+   },
+   {
+    "t": "h2",
+    "text": "Festival & Events"
+   },
+   {
+    "t": "h4",
+    "text": "Experience the lively celebrations and cultural traditions of Bayombong throughout the year"
+   },
+   {
+    "t": "p",
+    "text": "Fiestas & Festivals"
+   },
+   {
+    "t": "p",
+    "text": "Almost every province and city in the Philippines has all kings of fiestas celebrated all year round that shows the rich culture of the country. This practice has been embedded in Filipino Tradition and believed to have started even before the coming of the Spaniards. In August 2017, the Municipality of Bayombong held its first Bayongyong Festival to celebrate its annual town and patronal fiesta. the word Bayongyong was chosen by the Fiesta Executive Committee as a reminder to the people of the history of Bayombong."
+   },
+   {
+    "t": "h3",
+    "text": "Bayongyong Festival"
+   },
+   {
+    "t": "p",
+    "text": "Major activities that depict the culture and tradition of Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "#"
+   },
+   {
+    "t": "h4",
+    "text": "Activity"
+   },
+   {
+    "t": "h4",
+    "text": "Description / Significance"
+   },
+   {
+    "t": "h4",
+    "text": "01"
+   },
+   {
+    "t": "h4",
+    "text": "Street Dancing Competition"
+   },
+   {
+    "t": "h4",
+    "text": "Traditional street dance competition with expanded barangay and school participation."
+   },
+   {
+    "t": "h4",
+    "text": "02"
+   },
+   {
+    "t": "h4",
+    "text": "Agri-Trade Fair & Food Expo"
+   },
+   {
+    "t": "h4",
+    "text": "Showcasing local products, crafts, and delicacies, promoting agri-business and tourism."
+   },
+   {
+    "t": "h4",
+    "text": "03"
+   },
+   {
+    "t": "h4",
+    "text": "Heritage and Cultural Night"
+   },
+   {
+    "t": "h4",
+    "text": "Evening of cultural songs, theatre, and poetry celebrating Bayombong's history and values."
+   },
+   {
+    "t": "h4",
+    "text": "04"
+   },
+   {
+    "t": "h4",
+    "text": "Eco-Tourism Awareness Activities"
+   },
+   {
+    "t": "h4",
+    "text": "Tree planting, clean-up drives, and nature walks to promote sustainable tourism."
+   },
+   {
+    "t": "h4",
+    "text": "05"
+   },
+   {
+    "t": "h4",
+    "text": "Saniata ti Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "A pageant that showcases beauty, talent, and cultural pride of Bayombong youth."
+   },
+   {
+    "t": "h4",
+    "text": "06"
+   },
+   {
+    "t": "h4",
+    "text": "Art Gallery"
+   },
+   {
+    "t": "h4",
+    "text": "Exhibit of paintings, crafts, and artworks by local artists and students."
+   },
+   {
+    "t": "h4",
+    "text": "07"
+   },
+   {
+    "t": "h4",
+    "text": "Street Style Dance Clash"
+   },
+   {
+    "t": "h4",
+    "text": "A modern dance competition highlighting youth creativity, blending street culture and fiesta."
+   },
+   {
+    "t": "h4",
+    "text": "08"
+   },
+   {
+    "t": "h4",
+    "text": "Motorshow"
+   },
+   {
+    "t": "h4",
+    "text": "Exhibition of cars and motorcycles that highlight local motoring skills and automotive culture."
+   },
+   {
+    "t": "h4",
+    "text": "09"
+   },
+   {
+    "t": "h4",
+    "text": "Laro ng Lahi"
+   },
+   {
+    "t": "h4",
+    "text": "Traditional Filipino games promoting unity, teamwork, and cultural heritage."
+   },
+   {
+    "t": "h4",
+    "text": "10"
+   },
+   {
+    "t": "h4",
+    "text": "Bayombong Fun Run & Bike Relay"
+   },
+   {
+    "t": "h4",
+    "text": "Community fitness and unity activity ties to the theme Hakbang ng Pagkakaisa."
+   },
+   {
+    "t": "h4",
+    "text": "11"
+   },
+   {
+    "t": "h4",
+    "text": "LGU Night"
+   },
+   {
+    "t": "h4",
+    "text": "A special celebration featuring municipal employees through music, performances and camaraderie."
+   },
+   {
+    "t": "h4",
+    "text": "12"
+   },
+   {
+    "t": "h4",
+    "text": "Gabi ng Pasasalamat"
+   },
+   {
+    "t": "h4",
+    "text": "A thanksgiving night honoring participants, partners, and the community for their support."
+   },
+   {
+    "t": "h3",
+    "text": "Annual Events of Bayombong"
+   },
+   {
+    "t": "p",
+    "text": "Municipal-wide celebrations observed every year"
+   },
+   {
+    "t": "h4",
+    "text": "Founding Anniversary"
+   },
+   {
+    "t": "p",
+    "text": "April 12"
+   },
+   {
+    "t": "p",
+    "text": "Bayombong was formally founded on June 12, 1739 during the Mass officiated by Father Pedro Freire in a makeshift chapel at the foot of Bangan Hill. Gaddang songs and dances are usually performed during this event."
+   },
+   {
+    "t": "h4",
+    "text": "Mahal na Araw - 14 Stations of the Cross at Bangan Hill"
+   },
+   {
+    "t": "p",
+    "text": "Holy Week / Good Friday"
+   },
+   {
+    "t": "p",
+    "text": "Hundreds of people from Bayombong and neighboring municipalities flock to Bangan Hill to commemorate and witness the re-enactment of the 14 Stations of the Cross as told in the Bible."
+   },
+   {
+    "t": "h4",
+    "text": "Founding Anniversary"
+   },
+   {
+    "t": "p",
+    "text": "Last Week of October – November 2"
+   },
+   {
+    "t": "p",
+    "text": "The Municipality celebrates Halloween in coordination with the private sector and CSOs, decorating the Town Hall and holding activities in observance of the occasion."
+   },
+   {
+    "t": "h4",
+    "text": "Paskuhan sa Bayombong"
+   },
+   {
+    "t": "p",
+    "text": "Paskuhan sa Bayombong"
+   },
+   {
+    "t": "p",
+    "text": "A month-long Christmas celebration starting with the Parade of Lanterns and culminating with a New Year’s Eve fireworks display. It showcases Filipino traditions through decorations, dances, and songs."
+   },
+   {
+    "t": "h3",
+    "text": "Fiestas of the 25 Barangays"
+   },
+   {
+    "t": "h4",
+    "text": "Barangay"
+   },
+   {
+    "t": "h4",
+    "text": "Festival / Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "Date"
+   },
+   {
+    "t": "h4",
+    "text": "Don Mariano Marcos"
+   },
+   {
+    "t": "h4",
+    "text": "St. Lourdes Patronal Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "February 11-13"
+   },
+   {
+    "t": "h4",
+    "text": "Cabuaan"
+   },
+   {
+    "t": "h4",
+    "text": "Bua Festival"
+   },
+   {
+    "t": "h4",
+    "text": "April"
+   },
+   {
+    "t": "h4",
+    "text": "Bonfal East"
+   },
+   {
+    "t": "h4",
+    "text": "Panaglinlinay Festival"
+   },
+   {
+    "t": "h4",
+    "text": "April"
+   },
+   {
+    "t": "h4",
+    "text": "Vista Alegre"
+   },
+   {
+    "t": "h4",
+    "text": "St. Lorenzo Ruiz Barangay Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "April 12-14"
+   },
+   {
+    "t": "h4",
+    "text": "Paitan"
+   },
+   {
+    "t": "h4",
+    "text": "Papaitan Festival"
+   },
+   {
+    "t": "h4",
+    "text": "April 24-25"
+   },
+   {
+    "t": "h4",
+    "text": "Masoc"
+   },
+   {
+    "t": "h4",
+    "text": "Barangay Annual Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "April 26-28"
+   },
+   {
+    "t": "h4",
+    "text": "Don Mariano Perez"
+   },
+   {
+    "t": "h4",
+    "text": "Barangay Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "April 27-28"
+   },
+   {
+    "t": "h4",
+    "text": "Buenavista"
+   },
+   {
+    "t": "h4",
+    "text": "Barangay & Patronal Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "April 29"
+   },
+   {
+    "t": "h4",
+    "text": "Casat"
+   },
+   {
+    "t": "h4",
+    "text": "Talong Festival"
+   },
+   {
+    "t": "h4",
+    "text": "April 29 - May 1"
+   },
+   {
+    "t": "h4",
+    "text": "Busilac"
+   },
+   {
+    "t": "h4",
+    "text": "Mannalon Festival"
+   },
+   {
+    "t": "h4",
+    "text": "May 1"
+   },
+   {
+    "t": "h4",
+    "text": "Districy IV"
+   },
+   {
+    "t": "h4",
+    "text": "Barangay & Patronal Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "May 2 - 3"
+   },
+   {
+    "t": "h4",
+    "text": "Magapuy"
+   },
+   {
+    "t": "h4",
+    "text": "Barangay Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "May 2 - 4"
+   },
+   {
+    "t": "h4",
+    "text": "Magsaysay"
+   },
+   {
+    "t": "h4",
+    "text": "Barangay Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "May 8 - 10"
+   },
+   {
+    "t": "h4",
+    "text": "Don Domingo Maddela"
+   },
+   {
+    "t": "h4",
+    "text": "Barangay & Patronal Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "May 17 - 18"
+   },
+   {
+    "t": "h4",
+    "text": "Salvacion"
+   },
+   {
+    "t": "h4",
+    "text": "Nuestra's De Salvacion Festival"
+   },
+   {
+    "t": "h4",
+    "text": "May 24 - 26"
+   },
+   {
+    "t": "h4",
+    "text": "Ipil-Cuneg"
+   },
+   {
+    "t": "h4",
+    "text": "Barangay Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "June"
+   },
+   {
+    "t": "h4",
+    "text": "Bonfal West"
+   },
+   {
+    "t": "h4",
+    "text": "Pinag-aapit Festival"
+   },
+   {
+    "t": "h4",
+    "text": "July"
+   },
+   {
+    "t": "h4",
+    "text": "Bonfal Proper"
+   },
+   {
+    "t": "h4",
+    "text": "Panagyaman Festival"
+   },
+   {
+    "t": "h4",
+    "text": "July 26 - 27"
+   },
+   {
+    "t": "h4",
+    "text": "Sta. Rosa"
+   },
+   {
+    "t": "h4",
+    "text": "St. Rose de Lima Festival"
+   },
+   {
+    "t": "h4",
+    "text": "August 20 - 30"
+   },
+   {
+    "t": "h4",
+    "text": "Don Tomas Maddela"
+   },
+   {
+    "t": "h4",
+    "text": "Barangay Fiesta"
+   },
+   {
+    "t": "h4",
+    "text": "October 19 - 20"
+   },
+   {
+    "t": "h4",
+    "text": "Bansing"
+   },
+   {
+    "t": "h4",
+    "text": "Harvest Festival"
+   },
+   {
+    "t": "h4",
+    "text": "December"
+   },
+   {
+    "t": "h4",
+    "text": "San Nicolas"
+   },
+   {
+    "t": "h4",
+    "text": "Inandila Festival - pending enacted Barangay Ordinance"
+   },
+   {
+    "t": "h4",
+    "text": "December 4 - 6"
+   },
+   {
+    "t": "h4",
+    "text": "La Torre South"
+   },
+   {
+    "t": "h4",
+    "text": "Tinupig Festival"
+   },
+   {
+    "t": "h4",
+    "text": "December 6 - 8"
+   },
+   {
+    "t": "h4",
+    "text": "La Torre North"
+   },
+   {
+    "t": "h4",
+    "text": "Nilapet Festival"
+   },
+   {
+    "t": "h4",
+    "text": "December 8 - 9"
+   },
+   {
+    "t": "h4",
+    "text": "Luyang"
+   },
+   {
+    "t": "h4",
+    "text": "Panag-aapit Festival"
+   },
+   {
+    "t": "h4",
+    "text": "December 12 - 13"
+   }
+  ],
+  "bgs": []
+ },
+ "travel-info": {
+  "url": "https://nvbayombonglgu.com/travel-info/",
+  "title": "Travel Info - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Travel Info"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism/",
+    "text": "Home"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "Travel Info"
+   },
+   {
+    "t": "h2",
+    "text": "Travel Information"
+   },
+   {
+    "t": "h4",
+    "text": "Everything you need to know to plan your perfect trip to Bayombong, Nueva Vizcaya"
+   },
+   {
+    "t": "p",
+    "text": "Getting Here & Getting Around"
+   },
+   {
+    "t": "h4",
+    "text": "Travel Information"
+   },
+   {
+    "t": "p",
+    "text": "Bayombong, the capital of Nueva Vizcaya, is accessible by land from Manila in 6 – 8 hours via the Cagayan Valley Road. Whether you’re arriving by bus, private car, or a quick flight to Cauayan, here’s everything you need to plan your journey."
+   },
+   {
+    "t": "h3",
+    "text": "How to Get to Bayombong"
+   },
+   {
+    "t": "p",
+    "text": "Choose the transport mode that works best for you"
+   },
+   {
+    "t": "h4",
+    "text": "By Bus"
+   },
+   {
+    "t": "p",
+    "text": "From Manila:\nCubao (Quezon City) or Pasay terminals\nBus Lines:\nVictory Liner, Five Star Bus, Baliwag Transit\nTravel Time:\n6 – 8 hours depending on traffic\nFare Range:\nu20b1 400 – u20b1 700 (ordinary to aircon)\nSchedule:\nDay and Night trips are available"
+   },
+   {
+    "t": "p",
+    "text": "Book overnight buses to arrive fresh in the morning. Aircon buses are recommended for comfort."
+   },
+   {
+    "t": "h4",
+    "text": "By Private Vehicle"
+   },
+   {
+    "t": "p",
+    "text": "Route:\nNLEX u2192 TPLEX u2192 San Jose, Nueva Ecija u2192 Dalton Pass u2192 Maharlika Hwy (Rt. 5 / AH26)\nOrder of Towns:\nSanta Fe, Aritao, Bambang, Bayombong\nDistance:\n~295 – 300 km from Manila depending on start point\nTravel Time:\n5 – 6 hours (light traffic)\nEntry Point:\nBayombong is reached directly after crossing from Bambang"
+   },
+   {
+    "t": "h4",
+    "text": "By Air + Land"
+   },
+   {
+    "t": "p",
+    "text": "Nearest Airport:\nCauayan Airport, Isabela (~90 km, ~2 hrs)\nAlternative:\nTuguegarao Airport, Cagayan (~150 km, ~2 hrs)\nAirlines:\nCebu Pacific, Philippine Airlines (Manila routes)\nFlight Time:\n~1 hour from Manila\nOnward Transport:\nRent a van or take a bus from the airport"
+   },
+   {
+    "t": "p",
+    "text": "Flying cuts travel time significantly, Pre-arrange a van rental from Cauayan airport for most convenient connection."
+   },
+   {
+    "t": "h4",
+    "text": "Local Transport"
+   },
+   {
+    "t": "p",
+    "text": "Tricycle:\nMain intra-municipal transport; u20b110 – u20b130 per ride\nJeepney:\nRoutes connecting Bayombong to nearby towns\nE BUS:\nCommon for barangay-to-town center routes\nVan for Hire:\nAvailable for day tours and group travel"
+   },
+   {
+    "t": "p",
+    "text": "Tricycles are the easiest way to get around town. Agree on the fare before boarding."
+   },
+   {
+    "t": "h3",
+    "text": "Best Time to Visit"
+   },
+   {
+    "t": "p",
+    "text": "Bayombong’s climate is generally pleasant year-round but varies by season"
+   },
+   {
+    "t": "h5",
+    "text": "Beast Season"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "Highly Recommended"
+   },
+   {
+    "t": "h5",
+    "text": "November - February"
+   },
+   {
+    "t": "p",
+    "text": "Cool and dry. Ideal for outdoor activities, trekking, and sightseeing. Average temp: 18-24u00b0C"
+   },
+   {
+    "t": "h6",
+    "text": "Shoulder Season"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "Good"
+   },
+   {
+    "t": "h5",
+    "text": "March - May"
+   },
+   {
+    "t": "p",
+    "text": "Warm and dry. Still good for travel though afternoons can be hot. Festival season begins."
+   },
+   {
+    "t": "h5",
+    "text": "Wet Season"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "Plan Carefully"
+   },
+   {
+    "t": "h5",
+    "text": "June - October"
+   },
+   {
+    "t": "p",
+    "text": "Frequent rains and occasional typhoons. Some mountain roads may be impassable. Pack rain gear."
+   },
+   {
+    "t": "h3",
+    "text": "Best Time to Visit"
+   },
+   {
+    "t": "p",
+    "text": "Use Bayombong as your base to explore the Cagayan Valley region"
+   },
+   {
+    "t": "h4",
+    "text": "Destination"
+   },
+   {
+    "t": "h4",
+    "text": "Distance"
+   },
+   {
+    "t": "h4",
+    "text": "Travel Time"
+   },
+   {
+    "t": "h4",
+    "text": "Highlights"
+   },
+   {
+    "t": "h4",
+    "text": "Bambang"
+   },
+   {
+    "t": "h4",
+    "text": "~12 km south"
+   },
+   {
+    "t": "h4",
+    "text": "20 min"
+   },
+   {
+    "t": "h4",
+    "text": "Last fuel stop before Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "Solano"
+   },
+   {
+    "t": "h4",
+    "text": "~15 km south"
+   },
+   {
+    "t": "h4",
+    "text": "20 min"
+   },
+   {
+    "t": "h4",
+    "text": "Commercial hub, banks, malls"
+   },
+   {
+    "t": "h4",
+    "text": "Dupax del Norte"
+   },
+   {
+    "t": "h4",
+    "text": "35 km"
+   },
+   {
+    "t": "h4",
+    "text": "50 min"
+   },
+   {
+    "t": "h4",
+    "text": "Remman Agri-Tourism"
+   },
+   {
+    "t": "h4",
+    "text": "Kasibu"
+   },
+   {
+    "t": "h4",
+    "text": "45 km"
+   },
+   {
+    "t": "h4",
+    "text": "1 hr"
+   },
+   {
+    "t": "h4",
+    "text": "Waterfall and highland villages"
+   },
+   {
+    "t": "h4",
+    "text": "Baguio City"
+   },
+   {
+    "t": "h4",
+    "text": "195 km"
+   },
+   {
+    "t": "h4",
+    "text": "4 hrs"
+   },
+   {
+    "t": "h4",
+    "text": "Via Aritao-Ambaguio Road"
+   },
+   {
+    "t": "h4",
+    "text": "Santiago City"
+   },
+   {
+    "t": "h4",
+    "text": "85 km"
+   },
+   {
+    "t": "h4",
+    "text": "1.5 hrs"
+   },
+   {
+    "t": "h4",
+    "text": "Isabela gateway city"
+   },
+   {
+    "t": "h3",
+    "text": "Practical Information"
+   },
+   {
+    "t": "p",
+    "text": "Contact, hour, and essentials for your visit"
+   },
+   {
+    "t": "p",
+    "text": "Tourism Office Hotline\n(078) 123-4567\nMunicipal Hall, Bayombong"
+   },
+   {
+    "t": "p",
+    "text": "Emergency / PNP\n(63) 915-311-6455\nBayombong Police Station"
+   },
+   {
+    "t": "p",
+    "text": "Municipal Hall\nPoblacion, Bayombong\nNueva Vizcaya, Philippines"
+   },
+   {
+    "t": "p",
+    "text": "Tourism Office Hours\nMon – Fri, 8:00 AM – 5:00 PM\nClosed on weekends & holidays"
+   },
+   {
+    "t": "p",
+    "text": "Average Temperature\n18u00b0C – 28 u00b0C\nCooler in upland barangays"
+   },
+   {
+    "t": "p",
+    "text": "Language\nFilipino, Ilocano, Gaddang\nEnglish widely understood"
+   }
+  ],
+  "bgs": []
+ },
+ "food-dining": {
+  "url": "https://nvbayombonglgu.com/elementor-page-3849/",
+  "title": "Food & Dining - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Food & Dining"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism/",
+    "text": "Home"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "Food & Dining"
+   },
+   {
+    "t": "h2",
+    "text": "Food & Dining"
+   },
+   {
+    "t": "h4",
+    "text": "Taste the authentic flavors of Nueva Vizcaya --- local delicacies, restaurants, and culinary experiences"
+   },
+   {
+    "t": "p",
+    "text": "Official Directory"
+   },
+   {
+    "t": "p",
+    "text": "Almost every province and city in the Philippines has all kings of fiestas celebrated all year round that shows the rich culture of the country. This practice has been embedded in Filipino Tradition and believed to have started even before the coming of the Spaniards. In August 2017, the Municipality of Bayombong held its first Bayongyong Festival to celebrate its annual town and patronal fiesta. the word Bayongyong was chosen by the Fiesta Executive Committee as a reminder to the people of the history of Bayombong."
+   },
+   {
+    "t": "text",
+    "text": "All"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "#"
+   },
+   {
+    "t": "h4",
+    "text": "Establishment"
+   },
+   {
+    "t": "h4",
+    "text": "Type"
+   },
+   {
+    "t": "h4",
+    "text": "Address"
+   },
+   {
+    "t": "h4",
+    "text": "1"
+   },
+   {
+    "t": "h4",
+    "text": "Ate Lorna's Eatery"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Balbas Bldg., Aglipay St. DIst. IV"
+   },
+   {
+    "t": "h4",
+    "text": "2"
+   },
+   {
+    "t": "h4",
+    "text": "Bangan Hill Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Bangan Hill, Nat'l Park (BHNP)"
+   },
+   {
+    "t": "h4",
+    "text": "3"
+   },
+   {
+    "t": "h4",
+    "text": "Calle Boulevard Diner"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "#1 Dr. Galam Stall Dumlao Blvd."
+   },
+   {
+    "t": "h4",
+    "text": "4"
+   },
+   {
+    "t": "h4",
+    "text": "Chik-Hen Joe Grill and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Luyang, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "5"
+   },
+   {
+    "t": "h4",
+    "text": "D and J House"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "P6 Bonfal Proper, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "6"
+   },
+   {
+    "t": "h4",
+    "text": "D-3rd Restaurant Management"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "137 Ponce St. Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "7"
+   },
+   {
+    "t": "h4",
+    "text": "Daruma Japanese Cuisine Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Jeremy & Jan Bldg. LB Perez St."
+   },
+   {
+    "t": "h4",
+    "text": "8"
+   },
+   {
+    "t": "h4",
+    "text": "Diffun Saranay & Development Cooperative (DISADECO)"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Purok 3, San Nicholas"
+   },
+   {
+    "t": "h4",
+    "text": "9"
+   },
+   {
+    "t": "h4",
+    "text": "Duque's Nook Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Highway, P-1 Magsaysay"
+   },
+   {
+    "t": "h4",
+    "text": "10"
+   },
+   {
+    "t": "h4",
+    "text": "Ex Curia Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Capt. Dela Cruz St. DTM"
+   },
+   {
+    "t": "h4",
+    "text": "11"
+   },
+   {
+    "t": "h4",
+    "text": "Gracias Diner"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "P7 Bldg. NVSU Rd. DDM"
+   },
+   {
+    "t": "h4",
+    "text": "12"
+   },
+   {
+    "t": "h4",
+    "text": "Gumavu Grill and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Vinzent Bldg., Saquing St, DMM"
+   },
+   {
+    "t": "h4",
+    "text": "13"
+   },
+   {
+    "t": "h4",
+    "text": "H.I.G. Grill and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Jaena St., District III Poblacion, DMM"
+   },
+   {
+    "t": "h4",
+    "text": "14"
+   },
+   {
+    "t": "h4",
+    "text": "IJE Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Bonfal East, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "15"
+   },
+   {
+    "t": "h4",
+    "text": "Inaka Shokodu Japanese Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Mallari Bldg. Nat'l Hway, Bonfal West (Beside INC)"
+   },
+   {
+    "t": "h4",
+    "text": "16"
+   },
+   {
+    "t": "h4",
+    "text": "Juel Shanelle Inn and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Highway, DMP"
+   },
+   {
+    "t": "h4",
+    "text": "17"
+   },
+   {
+    "t": "h4",
+    "text": "Kainyugan Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Diversion Rd., San Nicholas"
+   },
+   {
+    "t": "h4",
+    "text": "18"
+   },
+   {
+    "t": "h4",
+    "text": "Kristia's Restobar"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Highway, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "19"
+   },
+   {
+    "t": "h4",
+    "text": "Kuya J Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Rd. Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "20"
+   },
+   {
+    "t": "h4",
+    "text": "Levie's Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "SMU College Bldg., DMM"
+   },
+   {
+    "t": "h4",
+    "text": "21"
+   },
+   {
+    "t": "h4",
+    "text": "Lo Tus Garden Hotel"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "PK-7, Diversion Rd. Sta. Rosa"
+   },
+   {
+    "t": "h4",
+    "text": "22"
+   },
+   {
+    "t": "h4",
+    "text": "Marisa's Kitchenette"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Ponce St., Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "23"
+   },
+   {
+    "t": "h4",
+    "text": "Max's Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Nat'l Highway, Sta. Rosa"
+   },
+   {
+    "t": "h4",
+    "text": "24"
+   },
+   {
+    "t": "h4",
+    "text": "Momo's Bistro"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Aglipay St. Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "25"
+   },
+   {
+    "t": "h4",
+    "text": "Nakkong Food Center"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Belisario St, San Nicholas North"
+   },
+   {
+    "t": "h4",
+    "text": "26"
+   },
+   {
+    "t": "h4",
+    "text": "Patio Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "P3 Alejandro St., Salvacion"
+   },
+   {
+    "t": "h4",
+    "text": "27"
+   },
+   {
+    "t": "h4",
+    "text": "Roadway Grill and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Masoc, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "28"
+   },
+   {
+    "t": "h4",
+    "text": "Saber Inn Inc."
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Nat'l Highway, Purok 4, District IV"
+   },
+   {
+    "t": "h4",
+    "text": "29"
+   },
+   {
+    "t": "h4",
+    "text": "Sabores Del Norte Grill and Resto"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Purok 7, Diversion Road, Sta. Rosa"
+   },
+   {
+    "t": "h4",
+    "text": "30"
+   },
+   {
+    "t": "h4",
+    "text": "Shakey's Pizza Asia Ventures Inc."
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Road, Bonfal West"
+   },
+   {
+    "t": "h4",
+    "text": "31"
+   },
+   {
+    "t": "h4",
+    "text": "Sinugba Sang Bacolod"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Don Tomas Maddela, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "32"
+   },
+   {
+    "t": "h4",
+    "text": "Six Bess's Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "District IV, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "33"
+   },
+   {
+    "t": "h4",
+    "text": "Sizzle"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Capt. Dela Cruz Street, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "34"
+   },
+   {
+    "t": "h4",
+    "text": "South 9 Seafood Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Bypass Road, Bonfal Proper"
+   },
+   {
+    "t": "h4",
+    "text": "35"
+   },
+   {
+    "t": "h4",
+    "text": "Sugimoto Grill and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Purok 5, San Nicholas North"
+   },
+   {
+    "t": "h4",
+    "text": "36"
+   },
+   {
+    "t": "h4",
+    "text": "Tamn-an Mt. Resort and Hotel"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Purok 6, Busilac"
+   },
+   {
+    "t": "h4",
+    "text": "37"
+   },
+   {
+    "t": "h4",
+    "text": "The Crunch Bayombong Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Regidor St, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "38"
+   },
+   {
+    "t": "h4",
+    "text": "Vizcaya White Stone Corp. (Mrs. Bakers)"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Rd., DTM, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "39"
+   },
+   {
+    "t": "h4",
+    "text": "Zen Hotel"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "P1 Bonfal Proper, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "40"
+   },
+   {
+    "t": "h4",
+    "text": "ABD Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Don Tomas Maddela, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "41"
+   },
+   {
+    "t": "h4",
+    "text": "Bangan Hill Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Bangan Hill National Park (BHNP)"
+   },
+   {
+    "t": "h4",
+    "text": "42"
+   },
+   {
+    "t": "h4",
+    "text": "Cafe Antonio by Zen"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "P1, Bonfal Proper"
+   },
+   {
+    "t": "h4",
+    "text": "43"
+   },
+   {
+    "t": "h4",
+    "text": "Cafe Gerardo"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "P-1, Sta. Rosa, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "44"
+   },
+   {
+    "t": "h4",
+    "text": "Clark Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "#36 Dumlao Blvd., Don Domingo"
+   },
+   {
+    "t": "h4",
+    "text": "45"
+   },
+   {
+    "t": "h4",
+    "text": "Diffun Saranay Development Coop (DISADECO)"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "National Rd., Purok 3, San Nicholas"
+   },
+   {
+    "t": "h4",
+    "text": "46"
+   },
+   {
+    "t": "h4",
+    "text": "Ex Curia Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Capt. Dela Cruz St. DTM"
+   },
+   {
+    "t": "h4",
+    "text": "47"
+   },
+   {
+    "t": "h4",
+    "text": "Gumorning NV. Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "13 Basa St. Don Domingo Maddela"
+   },
+   {
+    "t": "h4",
+    "text": "48"
+   },
+   {
+    "t": "h4",
+    "text": "Juan's Coffee Shop"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Brgy. Masoc, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "49"
+   },
+   {
+    "t": "h4",
+    "text": "Kalye Street Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Saquing St., Don Tomas Maddela"
+   },
+   {
+    "t": "h4",
+    "text": "50"
+   },
+   {
+    "t": "h4",
+    "text": "Macabbabad Agri Tourism Park"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Purok 3, Busilac"
+   },
+   {
+    "t": "h4",
+    "text": "51"
+   },
+   {
+    "t": "h4",
+    "text": "Mrs. Bakers"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Nat'l Highway, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "52"
+   },
+   {
+    "t": "h4",
+    "text": "Nessy's Cake and Pastries"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "SPM Bopila Bldg. Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "53"
+   },
+   {
+    "t": "h4",
+    "text": "Riley's Cafeteria"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "SMU College Canteen, DMM"
+   },
+   {
+    "t": "h4",
+    "text": "#"
+   },
+   {
+    "t": "h4",
+    "text": "Establishment"
+   },
+   {
+    "t": "h4",
+    "text": "Type"
+   },
+   {
+    "t": "h4",
+    "text": "Address"
+   },
+   {
+    "t": "h4",
+    "text": "1"
+   },
+   {
+    "t": "h4",
+    "text": "Ate Lorna's Eatery"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Balbas Bldg., Aglipay St. Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "2"
+   },
+   {
+    "t": "h4",
+    "text": "Bangan Hill Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Bangan Hill, Nat'l Park (BHNP)"
+   },
+   {
+    "t": "h4",
+    "text": "3"
+   },
+   {
+    "t": "h4",
+    "text": "Calle Boulevard Diner"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "#1 Dr. Galam Stall Dumlao Blvd."
+   },
+   {
+    "t": "h4",
+    "text": "4"
+   },
+   {
+    "t": "h4",
+    "text": "Chik-Hen Joe Grill and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Luyang, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "5"
+   },
+   {
+    "t": "h4",
+    "text": "D and J House"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "P6 Bonfal Proper, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "6"
+   },
+   {
+    "t": "h4",
+    "text": "D-3rd Restaurant Management"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "137 Ponce St. Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "7"
+   },
+   {
+    "t": "h4",
+    "text": "Daruma Japanese Cuisine Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Jeremy & Jan Bldg. LB Perez St."
+   },
+   {
+    "t": "h4",
+    "text": "8"
+   },
+   {
+    "t": "h4",
+    "text": "Diffun Saranay & Development Cooperative (DISADECO)"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Purok 3, San Nicholas"
+   },
+   {
+    "t": "h4",
+    "text": "9"
+   },
+   {
+    "t": "h4",
+    "text": "Duque's Nook Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Highway, P-1 Magsaysay"
+   },
+   {
+    "t": "h4",
+    "text": "10"
+   },
+   {
+    "t": "h4",
+    "text": "Ex Curia Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Capt. Dela Cruz St. DTM"
+   },
+   {
+    "t": "h4",
+    "text": "11"
+   },
+   {
+    "t": "h4",
+    "text": "Gracias Diner"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "P7 Bldg. NVSU Rd. DDM"
+   },
+   {
+    "t": "h4",
+    "text": "12"
+   },
+   {
+    "t": "h4",
+    "text": "Gumavu Grill and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Vinzent Bldg., Saquing St., DMM"
+   },
+   {
+    "t": "h4",
+    "text": "13"
+   },
+   {
+    "t": "h4",
+    "text": "H.I.G. Grill and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Jaena St., District III Poblacion, DMM"
+   },
+   {
+    "t": "h4",
+    "text": "14"
+   },
+   {
+    "t": "h4",
+    "text": "IJE Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Bonfal East, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "15"
+   },
+   {
+    "t": "h4",
+    "text": "Inaka Shokodu Japanese Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Mallari Bldg. Nat'l Hway, Bonfal West (beside INC)"
+   },
+   {
+    "t": "h4",
+    "text": "16"
+   },
+   {
+    "t": "h4",
+    "text": "Juel Shanelle Inn and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Highway DMP"
+   },
+   {
+    "t": "h4",
+    "text": "17"
+   },
+   {
+    "t": "h4",
+    "text": "Kainyugan Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Diversion Rd., San Nicholas"
+   },
+   {
+    "t": "h4",
+    "text": "18"
+   },
+   {
+    "t": "h4",
+    "text": "Kristia's Restobar"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Highway, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "19"
+   },
+   {
+    "t": "h4",
+    "text": "Kuya J Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Rd. Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "20"
+   },
+   {
+    "t": "h4",
+    "text": "Levie's Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "SMU College Bldg., DMM"
+   },
+   {
+    "t": "h4",
+    "text": "21"
+   },
+   {
+    "t": "h4",
+    "text": "Lo Tus Garden Hotel"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "PK-7, Diversion Rd. Sta. Rosa"
+   },
+   {
+    "t": "h4",
+    "text": "22"
+   },
+   {
+    "t": "h4",
+    "text": "Marissa's Kitchenette"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Ponce St., Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "23"
+   },
+   {
+    "t": "h4",
+    "text": "Max's Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Nat'l Highway, Sta. Rosa"
+   },
+   {
+    "t": "h4",
+    "text": "24"
+   },
+   {
+    "t": "h4",
+    "text": "Momo's Bistro"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Aglipay St. Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "25"
+   },
+   {
+    "t": "h4",
+    "text": "Nakkong Food Center"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Belisario St, San Nicholas North"
+   },
+   {
+    "t": "h4",
+    "text": "26"
+   },
+   {
+    "t": "h4",
+    "text": "Patio Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "P3 Alejandro St., Salvacion"
+   },
+   {
+    "t": "h4",
+    "text": "27"
+   },
+   {
+    "t": "h4",
+    "text": "Roadway Grill and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Masoc, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "28"
+   },
+   {
+    "t": "h4",
+    "text": "Saber Inn Inc."
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Nat'l Highway, Purok 4, DIst. IV"
+   },
+   {
+    "t": "h4",
+    "text": "29"
+   },
+   {
+    "t": "h4",
+    "text": "Sabores Del Norte Grill and Resto"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Purok 7, Diversion Road, Sta. Rosa"
+   },
+   {
+    "t": "h4",
+    "text": "30"
+   },
+   {
+    "t": "h4",
+    "text": "Shakey's Pizza Asia Ventures Inc."
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Rd., Bonfal West"
+   },
+   {
+    "t": "h4",
+    "text": "31"
+   },
+   {
+    "t": "h4",
+    "text": "Sinugba Sang Bacolod"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Don Tomas Maddela, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "32"
+   },
+   {
+    "t": "h4",
+    "text": "Six Bess's Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "District IV, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "33"
+   },
+   {
+    "t": "h4",
+    "text": "Sizzle"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Capt. Dela Cruz Street, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "34"
+   },
+   {
+    "t": "h4",
+    "text": "South 9 Seafood Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Bypass Road, Bonfal Proper"
+   },
+   {
+    "t": "h4",
+    "text": "35"
+   },
+   {
+    "t": "h4",
+    "text": "Sugimoto Grill and Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Purok 5, San Nicholas North"
+   },
+   {
+    "t": "h4",
+    "text": "36"
+   },
+   {
+    "t": "h4",
+    "text": "Tam-an Mt. Resort and Hotel"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Purok 6, Busilac"
+   },
+   {
+    "t": "h4",
+    "text": "37"
+   },
+   {
+    "t": "h4",
+    "text": "The Crunch Bayombong Restaurant"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "Regidor St., Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "38"
+   },
+   {
+    "t": "h4",
+    "text": "Vizcaya White Stone Corp. (Mrs. Bakers)"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "National Rd., DTM, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "39"
+   },
+   {
+    "t": "h4",
+    "text": "Zen Hotel"
+   },
+   {
+    "t": "text",
+    "text": "Restaurant"
+   },
+   {
+    "t": "h4",
+    "text": "P1 Bonfal Proper, Bayombong"
+   },
+   {
+    "t": "h5",
+    "text": "#"
+   },
+   {
+    "t": "h4",
+    "text": "Establishment"
+   },
+   {
+    "t": "h4",
+    "text": "Type"
+   },
+   {
+    "t": "h4",
+    "text": "Address"
+   },
+   {
+    "t": "h4",
+    "text": "1"
+   },
+   {
+    "t": "h4",
+    "text": "ABD Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Don Tomas Maddela, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "2"
+   },
+   {
+    "t": "h4",
+    "text": "Bangan Hill Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Bangan Hill National Park (BHNP)"
+   },
+   {
+    "t": "h4",
+    "text": "3"
+   },
+   {
+    "t": "h4",
+    "text": "Cafe Antonio by Zen"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "P1, Bonfal Proper"
+   },
+   {
+    "t": "h4",
+    "text": "4"
+   },
+   {
+    "t": "h4",
+    "text": "Cafe Gerardo"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "P-1, Sta. Rosa, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "5"
+   },
+   {
+    "t": "h4",
+    "text": "Clark Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "#36 Dumlao Blvd., Don Domingo"
+   },
+   {
+    "t": "h4",
+    "text": "6"
+   },
+   {
+    "t": "h4",
+    "text": "Diffun Saranay Development Coop (DISADECO)"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "National Rd., Purok 3, San Nicholas"
+   },
+   {
+    "t": "h4",
+    "text": "7"
+   },
+   {
+    "t": "h4",
+    "text": "Ex Curia Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Capt. Dela Cruz St. DTM"
+   },
+   {
+    "t": "h4",
+    "text": "8"
+   },
+   {
+    "t": "h4",
+    "text": "Gumorning NV. Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "13 Basa St. Don Domingo Maddela"
+   },
+   {
+    "t": "h4",
+    "text": "9"
+   },
+   {
+    "t": "h4",
+    "text": "Juan's Coffee Shop"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Brgy. Masoc, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "10"
+   },
+   {
+    "t": "h4",
+    "text": "Kalye Street Cafe"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Saquing St., Don Tomas Maddela"
+   },
+   {
+    "t": "h4",
+    "text": "11"
+   },
+   {
+    "t": "h4",
+    "text": "Macabbabad Agri Tourism Park"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Purok 3, Busilac"
+   },
+   {
+    "t": "h4",
+    "text": "12"
+   },
+   {
+    "t": "h4",
+    "text": "Mrs. Bakers"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "Nat'l Highway, Bayombong"
+   },
+   {
+    "t": "h4",
+    "text": "13"
+   },
+   {
+    "t": "h4",
+    "text": "Nessy's Cake And Pastries"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "SPM Bobila Bldg. Dist. IV"
+   },
+   {
+    "t": "h4",
+    "text": "14"
+   },
+   {
+    "t": "h4",
+    "text": "Riley's Cafeteria"
+   },
+   {
+    "t": "text",
+    "text": "Coffee Shop"
+   },
+   {
+    "t": "h4",
+    "text": "SMU College Canteen, DMM"
+   }
+  ],
+  "bgs": []
+ },
+ "tourism-accomodations": {
+  "url": "https://nvbayombonglgu.com/tourism-accomodations/",
+  "title": "Accomodations - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Accomodations"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism/",
+    "text": "Home"
+   },
+   {
+    "t": "link",
+    "href": "#",
+    "text": "Accomodations"
+   },
+   {
+    "t": "h2",
+    "text": "Accomodations"
+   },
+   {
+    "t": "h4",
+    "text": "Find the perfect place to stay --- from cozy inns to comfortable hotels in Bayombong"
+   },
+   {
+    "t": "p",
+    "text": "Official Directory"
+   },
+   {
+    "t": "p",
+    "text": "Find the perfect place to stay in Bayombong — from mountain resorts to drive-in hotels to cozy inns located along the national highway"
+   },
+   {
+    "t": "h4",
+    "text": "Hotel/ Inn / Lodge Listings"
+   },
+   {
+    "t": "h4",
+    "text": "#"
+   },
+   {
+    "t": "h4",
+    "text": "Activity"
+   },
+   {
+    "t": "h4",
+    "text": "Description / Significance"
+   },
+   {
+    "t": "h4",
+    "text": "1"
+   },
+   {
+    "t": "h4",
+    "text": "24/7 INN"
+   },
+   {
+    "t": "h5",
+    "text": "6 Nat’l Highway Bonfal Proper, Bayombong\n+63 956 409 6446\ntwentyfourseveninnandresort@gmail.com"
+   },
+   {
+    "t": "h4",
+    "text": "2"
+   },
+   {
+    "t": "h4",
+    "text": "Busilac Resort & Drive-In Hotel"
+   },
+   {
+    "t": "h5",
+    "text": "Nat’l Highway, Pk-3 Busilac, Bayombong\n+63 997 794 0287\nbusilacresortanddriveinhotel@gmail.com"
+   },
+   {
+    "t": "h4",
+    "text": "3"
+   },
+   {
+    "t": "h4",
+    "text": "Diffun Saranay & Development Coop. (DISADECO)"
+   },
+   {
+    "t": "h5",
+    "text": "Nat’l Rd., Purok 3, San Nicholas\n+63 916 632 6362\nhotel.disadeco@gmail.com"
+   },
+   {
+    "t": "h4",
+    "text": "4"
+   },
+   {
+    "t": "h4",
+    "text": "Juel Shanelle Inn and Restaurant"
+   },
+   {
+    "t": "h5",
+    "text": "Don Mariano Perez, Bayombong\n+63 936 667 7891\nlarajayneagron@gmail.com"
+   },
+   {
+    "t": "h4",
+    "text": "5"
+   },
+   {
+    "t": "h4",
+    "text": "MC Capitol View Inn"
+   },
+   {
+    "t": "h5",
+    "text": "#76 Capitol Site, National Road, Purok 3, Brgy. District 4, Bayombong\n+63 975 178 3463\ncvmcinn83@gmail.com"
+   },
+   {
+    "t": "h4",
+    "text": "6"
+   },
+   {
+    "t": "h4",
+    "text": "Lotus Garden Hotel"
+   },
+   {
+    "t": "h5",
+    "text": "Pk-7, Diversion Rd., Sta. Rosa\n+63 975 929 4142\nlotusgardenhotelnv@gmail.com"
+   },
+   {
+    "t": "h4",
+    "text": "7"
+   },
+   {
+    "t": "h4",
+    "text": "Saber Inn Inc."
+   },
+   {
+    "t": "h5",
+    "text": "115 National Road, District IV, Bayombong\n+63 978 362 0013\nsaberinn@gmail.com"
+   },
+   {
+    "t": "h4",
+    "text": "8"
+   },
+   {
+    "t": "h4",
+    "text": "Tam-An Mt. Resort & Hotel"
+   },
+   {
+    "t": "h5",
+    "text": "Purok 6, Busilac, Bayombong\n+63 917 502 4169\ntamanresort1999@gmail.com"
+   },
+   {
+    "t": "h4",
+    "text": "9"
+   },
+   {
+    "t": "h4",
+    "text": "Tatin's Leisure Farm Resort & Inn"
+   },
+   {
+    "t": "h5",
+    "text": "La Torre, Bayombong\n+63 927 059 1271\ntatinsresort_inn@yahoo.com"
+   },
+   {
+    "t": "h4",
+    "text": "10"
+   },
+   {
+    "t": "h4",
+    "text": "Twins Garden Resort Hotel"
+   },
+   {
+    "t": "h5",
+    "text": "Purok 6, Masoc, Bayombong\n+63 917 110 2706\ntwinsgardenbnv@yahoo.com"
+   },
+   {
+    "t": "h4",
+    "text": "11"
+   },
+   {
+    "t": "h4",
+    "text": "Wilwin Hotel"
+   },
+   {
+    "t": "h5",
+    "text": "Acierto St, Bonfal Proper, National Rd. District 4, Bayombong\n+63 905 407 7181\nwilwinhotel2022@gmail.com"
+   },
+   {
+    "t": "h4",
+    "text": "12"
+   },
+   {
+    "t": "h4",
+    "text": "Zen Hotel"
+   },
+   {
+    "t": "h5",
+    "text": "104 Purok 1, Bonfal Proper, Bayombong\n+63 917 120 9716\nzenhotelbayombong@zenhotelgroup.com"
+   }
+  ],
+  "bgs": []
+ },
+ "history-and-cultural-heritage": {
+  "url": "https://nvbayombonglgu.com/history-and-cultural-heritage/",
+  "title": "History and Cultural Heritage - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "History and Cultural Heritage"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism-about/",
+    "text": "BACK"
+   },
+   {
+    "t": "h3",
+    "text": "History and Cultural Heritage"
+   },
+   {
+    "t": "h3",
+    "text": "BRIEF HISTORY"
+   },
+   {
+    "t": "p",
+    "text": "Bayombong was established at the southern part of the present La Torre, where the “Bayumbung” river passes through. The Bayombong came from the Gaddang word “Bayongyong” which means the confluence of two or more mighty rivers. Another version has it that “Bayongyong” refers to a bamboo about 2 meters long used to carry fresh water from wells built along the river banks. As told, the Gaddanese never welcomed the Maalate’s retreat to other nearby areas. On their retreat, they left their most valuable possession, their bayongong. The place was literally littered with so many abandoned “bayongyongs”. Since then, the place was named “Bayumbung” as fitting reminder to the Gaddangs of their first taste in victory over attempted invasion of their private domains. It was delightful for Spanish missionaries to see the natives in long queues with their “bayongyong” filled with water on their shoulders. When asked from friars about the bamboo water containers, the carriers chorused “Bayongyong” in response. For convenience and for lack of fitting name, the Spanish friars baptized the place “Bayongyong” and later changed it to Bayombong.\n\nOn April 12, 1739, the Rev. Priest, Fr. Pedro Freire, an Augustinian, celebrated the first mass in Bayombong. Fr. Pedro baptized the first Christians (natives) on April 17.\n\nBayombong was organized and declared as the Capital Town of Nueva Vizcaya since the year 1856."
+   },
+   {
+    "t": "h3",
+    "text": "Culture of Bayombong"
+   },
+   {
+    "t": "p",
+    "text": "Bayombong, the capital of Nueva Vizcaya, stands as the province’s cultural, educational, and institutional center. Its culture reflects a rich tapestry woven from indigenous roots, colonial influences, and modern practices. The people of Bayombong embody values of malasakit (compassion), bayanihan (community spirit), and pagkamalikhain (creativity), which are evident in their everyday life, traditions, and community celebrations."
+   },
+   {
+    "t": "h4",
+    "text": "Cultural Identity and Traditions"
+   },
+   {
+    "t": "li",
+    "text": "Home to various ethnolinguistic groups such as Gaddang, Isinay, Ilocano, and Ifugao."
+   },
+   {
+    "t": "li",
+    "text": "Customs, beliefs, and rituals are preserved and expressed through oral traditions, crafts, and community gatherings."
+   },
+   {
+    "t": "li",
+    "text": "Agricultural practices, culinary heritage, and craft-making such as weaving and woodcraft remain vital expressions of cultural identity."
+   },
+   {
+    "t": "h4",
+    "text": "Festivals and Celebrations"
+   },
+   {
+    "t": "li",
+    "text": "Bayombong is deeply rooted in Gaddang cultural heritage, particularly celebrated through events like the Bayongyong Festival, which revives traditions and pays tribute to the town’s name is celebrated every first Friday of August, an annual festivity that showcases dancing, cultural shows, food and fairs symbolizing unity and creativity – derived from the Gaddang word bayongyong “confluence of rivers” or a bamboo water carrier."
+   },
+   {
+    "t": "p",
+    "text": "Local talents thrive in music, dance, theater, and visual arts, with schools and community groups providing platforms for cultural expression.\n\nYouth engagement in arts-based activities continues to foster cultural literacy and identity formation."
+   },
+   {
+    "t": "li",
+    "text": "St. Dominic de Guzman Patronal Fiesta – Held every August, this religious celebration is observed alongside the town fiesta of Bayombong. It honors St. Dominic de Guzman, the town’s patron saint, through liturgical activities, processions, and community festivities."
+   },
+   {
+    "t": "h3",
+    "text": "CULTURAL HERITAGE OF BAYOMBONG"
+   },
+   {
+    "t": "h5",
+    "text": "1. Saint Dominic de Guzman Cathedral (Bayombong Cathedral)"
+   },
+   {
+    "t": "li",
+    "text": "Commonly referred to as Bayombong Cathedral, this Baroque-style Roman Catholic Church serves as the seat of the Diocese of Bayombong and is dedicated to Saint Dominic de Guzman."
+   },
+   {
+    "t": "li",
+    "text": "Founded in 1739, by Augustinian friars, the first Eucharistic Mass was celebrated there in April of that year. It was later rededicated to Saint Dominic in September."
+   },
+   {
+    "t": "li",
+    "text": "The current facade, featuring brick ornamentation and an octagonal bell tower, exhibits a style reminiscent of other historic churches in the region like those in Dupax del Sur and Bambang."
+   },
+   {
+    "t": "li",
+    "text": "Bayongyong Festival – Celebrated every first Friday of August each year, this festival highlights the unity, creativity, and resilience of the people of Bayombong. It features colorful street dancing, cultural shows, and local food fairs that honour both tradition and progress."
+   },
+   {
+    "t": "h5",
+    "text": "2. People's Museum and Library"
+   },
+   {
+    "t": "li",
+    "text": "Housed in the former provincial capitol building, this two-storey structure is designated as an Important Cultural Property by the National Museum."
+   },
+   {
+    "t": "li",
+    "text": "Originally built in 1906, the building was restored post-World War II and functioned as the Capitol until 1993 before being adaptively reused as a museum and library."
+   },
+   {
+    "t": "li",
+    "text": "Architectural features like brick walls, capiz shell windows, and wood paneling reflect its Spanish-era origins (barangay-style bahay-na-bato)"
+   },
+   {
+    "t": "li",
+    "text": "It exhibits showcase local life and heritage: anthropological dioramas, indigenous products, textiles, ecclesiastical artifacts, and archival records."
+   },
+   {
+    "t": "h5",
+    "text": "3. Bangan Hill National Park"
+   },
+   {
+    "t": "li",
+    "text": "This 13.9-hectare protected area is both a natural and cultural treasure, established as a national park in 1995 under Republic Act No. 7954."
+   },
+   {
+    "t": "li",
+    "text": "It was the site of the first Mass in the province in 1739 and marks the founding of Bayombong."
+   },
+   {
+    "t": "li",
+    "text": "The hill remains a focal point for cultural and religious life, hosting an annual live enactment of the Stations of the Cross during lent, and offering scenic hiking trails with panoramic views."
+   },
+   {
+    "t": "h5",
+    "text": "4. Rizal Shrine of Nueva Vizcaya"
+   },
+   {
+    "t": "li",
+    "text": "Located in Barangay Casat, the Rizal Shrine is a modern cultural landmark featuring a 12-story Romanesque building housing a 16-meter bronze statue of José Rizal, along with other national heroes."
+   },
+   {
+    "t": "li",
+    "text": "Although not centuries old, it plays and important role in honoring Philippine history and identity within the municipality."
+   },
+   {
+    "t": "h5",
+    "text": "5. Indigenous (Gaddang) Cultural Heritage"
+   },
+   {
+    "t": "li",
+    "text": "Indigenous cultures and knowledge are prominently displayed during Indigenous People’s Month celebrations, featuring traditional attire, crafts, dances, and music from groups across the province – including Gaddang, Isinay, Kalanguya, Bugkalot (Ilongot), and I’wak communities"
+   },
+   {
+    "t": "p",
+    "text": "Bayombong’s cultural heritage is deeply tied to its identity as an educational and institutional center of Nueva Vizcaya. While not yet inscribed under the UNESCO World Heritage Sites, its historical and cultural landmarks, along with living traditions such as the Bayongyong Festival, form form part of the local cultural treasures that are promoted for preservation and recognition."
+   }
+  ],
+  "bgs": []
+ },
+ "geography-and-location-map": {
+  "url": "https://nvbayombonglgu.com/geography-and-location-map/",
+  "title": "Geography and Location Map - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Geography and Location Map"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism-about/",
+    "text": "BACK"
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/Geography%20and%20Map%20Location/Location%20and%20Accessibility.png?updatedAt=1790560830911",
+    "alt": "Location%20and%20Accessibility"
+   },
+   {
+    "t": "p",
+    "text": "The Municipality of Bayombong proudly serves as the provincial capital of Nueva Vizcaya, nestled within the Cagayan Valley (Region II) on the main island of Luzon."
+   },
+   {
+    "t": "p",
+    "text": "Distance: It lies approximately 293.7 km north of Metro Manila."
+   },
+   {
+    "t": "p",
+    "text": "Geographical Type: Completely landlocked."
+   },
+   {
+    "t": "p",
+    "text": "Neighboring Towns: It shares borders with Solano (northeast), Quezon (east), Bambang (south), and Ambaguio (west)."
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/Geography%20and%20Map%20Location/Historical%20Origin.png?updatedAt=1790560830848",
+    "alt": "Historical%20Origin"
+   },
+   {
+    "t": "p",
+    "text": "The town was originally established at the vibrant confluence of the Colocol and Magat Rivers. This defining geographical feature inspired its name – derived from the ancient Gaddang word “Bayongyong,” which translates to a “confluence of rivers” or refers to traditional bamboo water carrier."
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/Geography%20and%20Map%20Location/Land%20Area%20and%20Survey%20Milestone.png?updatedAt=1790560830919",
+    "alt": "Land%20Area%20and%20Survey%20Milestone"
+   },
+   {
+    "t": "p",
+    "text": "Bayombong spans a total land area of 16, 161.59 hectares. This is certified under Political Boundary Survey Pb-02-000123, a historic collaborative effort conducted from March to August 2012 by the:"
+   },
+   {
+    "t": "p",
+    "text": "1. Department of Environment and Natural Resources – Land Management Sector (DENR-LMS) Survey Team"
+   },
+   {
+    "t": "p",
+    "text": "2. LGU-Bayombong Technical Working Group"
+   },
+   {
+    "t": "p",
+    "text": "Through rigorous technical evaluation and diplomatic dialogue with neighboring local governments, all boundary disputes were successfully resolved. Because of this milestone, Bayombong stands distinct as the only municipality in the Province of Nueva Vizcaya with absolutely no political boundary conflicts."
+   },
+   {
+    "t": "link",
+    "href": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/Tourism%20About/Ph_locator_nueva_vizcaya_bayombong.png?updatedAt=1790560579416",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/Tourism%20About/Ph_locator_nueva_vizcaya_bayombong.png?updatedAt=1790560579416",
+    "alt": "Ph Locator Nueva Vizcaya Bayombong"
+   },
+   {
+    "t": "iframe",
+    "src": "https://maps.google.com/maps?q=Bayombong&t=m&z=11&output=embed&iwloc=near"
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/Geography%20and%20Map%20Location/Political%20Subdivision.png?updatedAt=1790560830840",
+    "alt": "Political%20Subdivision"
+   },
+   {
+    "t": "p",
+    "text": "Administratively, Bayombong is divided into 25 barangays, each further organized into localized puroks and sitios. The urban barangays form the bustling municipal center, while the outer communities showcase a scenic mix of plains and rolling hills."
+   },
+   {
+    "t": "p",
+    "text": "Urban (Poblacion) Barangays\nDistrict III (Don M. Perez)\nDistrict IV (Poblacion)\nDon Domingo Maddela (Poblacion)\nDon Mariano Marcos\nDon Tomas Maddela (Poblacion)"
+   },
+   {
+    "t": "p",
+    "text": "Rural and Upland Barangays\nBansing\nBonfal East\nBonfal Proper\nBonfal West\nBuenavista (Vista Hills)\nBusilac\nCabuaan\nCasat\nLa Torre North"
+   },
+   {
+    "t": "p",
+    "text": "La Torre South\nLuyang\nMagapuy\nMagsaysay\nMasoc\nPaitan\nSalvacion\nSan Nicolas North\nSan Nicolas South\nSanta Rosa\nVista Alegre"
+   }
+  ],
+  "bgs": []
+ },
+ "demographic-and-economic-profile": {
+  "url": "https://nvbayombonglgu.com/demographic-and-economic-profile/",
+  "title": "Demographic and Economic Profile - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Demographic and Economic Profile"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism-about/",
+    "text": "BACK"
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/Demographic%20and%20Economic%20Profile/Population%20and%20Demographic%20Profile.png?updatedAt=1790560926261",
+    "alt": "Population%20and%20Demographic%20Profile"
+   },
+   {
+    "t": "p",
+    "text": "According to the 2024 Census of Population, Bayombong has a total population of 72, 890 residents. This marks a notable rise from the 67, 714 recorded during the 2020 Census."
+   },
+   {
+    "t": "p",
+    "text": "Provincial Standing: Bayombong proudly retains its status as the most populous municipality in the entire Province of Nueva Vizcaya."
+   },
+   {
+    "t": "p",
+    "text": "Land Area Baseline: The municipality spans a total of 163.36 km²."
+   },
+   {
+    "t": "p",
+    "text": "Population Density: The updated population density stands at approximately 446 persons per square kilometer, which surpasses the 2020 baseline density of 415 persons/km²."
+   },
+   {
+    "t": "p",
+    "text": "Population Growth Trends"
+   },
+   {
+    "t": "p",
+    "text": "While the local population continues to expand, the average annual growth rate has shown a modest slowdown over the last decade:"
+   },
+   {
+    "t": "p",
+    "text": "Period 2015-2020: The population grew from 61,512 to 67, 714. This is an increase of +6,202 residents (10.08%), averaging an annual growth rate of 2.04% per year."
+   },
+   {
+    "t": "p",
+    "text": "Period 2020-2024: The population grew from 67,714 to 72,890. This is an increase of +5,176 residents (7.65%), reflecting a slightly reduced annual growth of approximately 1.86% annually. (Note: The 2024 report does not provide updated literacy rates or age/gender distribution figures. The average annual population growth has shown a modest slowdown)."
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/Demographic%20and%20Economic%20Profile/Economic%20Profile.png?updatedAt=1790560926192",
+    "alt": "Economic%20Profile"
+   },
+   {
+    "t": "p",
+    "text": "Administrative Hub:\nIt serves as the primary growth center of the province. It is the center of government institutions where most provincial and national government buildings, offices, and major educational institutions are located. Because of this administrative status, migrants flock to the municipality for education and employment, both in private and government sectors."
+   },
+   {
+    "t": "p",
+    "text": "Agricultural Foundation: The municipality’s economy lies heavily on agriculture. It is the primary source of livelihood of the people."
+   },
+   {
+    "t": "p",
+    "text": "Agricultural Land Cover: About 5,138 hectares (33.18% of the land area) is fully devoted to agriculture."
+   },
+   {
+    "t": "p",
+    "text": "Core Harvests: Palay (rice) serves as the primary crop, supported secondarily by corn and root crops."
+   },
+   {
+    "t": "p",
+    "text": "Municipal Financial Standing \nAccording to official accounting records provided by the Municipal Treasurer’s Office for the year 2025 (as of July), the local operating budget balances as follows:"
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/Demographic%20and%20Economic%20Profile/Operating%20Income.png?updatedAt=1790560925663",
+    "alt": "Operating%20Income"
+   },
+   {
+    "t": "img",
+    "src": "https://ik.imagekit.io/BayombongLGU/Website/Tourism/Demographic%20and%20Economic%20Profile/Operating%20Expenditure.png?updatedAt=1790560926187",
+    "alt": "Operating%20Expenditure"
+   }
+  ],
+  "bgs": []
+ },
+ "tourism-mission-vision": {
+  "url": "https://nvbayombonglgu.com/tourism-mission-vision/",
+  "title": "Tourism Mission Vision - nvbayombonglgu.com",
+  "blocks": [
+   {
+    "t": "h1",
+    "text": "Tourism Mission Vision"
+   },
+   {
+    "t": "link",
+    "href": "https://nvbayombonglgu.com/tourism-about/",
+    "text": "BACK"
+   },
+   {
+    "t": "h3",
+    "text": "Municipal Vision"
+   },
+   {
+    "t": "p",
+    "text": "“Bayombong as a premiere center of quality education and eco-governance in the Region, sustained by a vital economy in a safe, healthy and resilient community governed by Selfless and competent stakeholders.”"
+   },
+   {
+    "t": "h3",
+    "text": "Vision and Mission for Culture, Arts and Tourism"
+   },
+   {
+    "t": "p",
+    "text": "Provincial Alignment\n\n“Nueva Vizcaya, with united and active cultural community, at the forefront of promoting holistic and shared cultural values, for a vibrant and sustainable local culture and arts."
+   },
+   {
+    "t": "p",
+    "text": "Municipality of Bayombong Mandates"
+   },
+   {
+    "t": "p",
+    "text": "The Culture & Tourism Vision: A vibrant, inclusive, and culturally-rich Bayombong that nurtures artistic expression and preserves heritage for future generations."
+   },
+   {
+    "t": "p",
+    "text": "The Culture & Tourism Mission: To protect and promote Bayombong’s cultural heritage and artistic expressions, enriching education, tourism, and community life for present and future generations."
+   },
+   {
+    "t": "h3",
+    "text": "Core Governance Values"
+   },
+   {
+    "t": "p",
+    "text": "To guide local tourism developments and heritage preservation initiatives, the community upholds six foundational pillars:"
+   },
+   {
+    "t": "p",
+    "text": "Unity: Working together as one community in celebrating our heritage."
+   },
+   {
+    "t": "p",
+    "text": "Pride: Honoring Bayombong’s identity, history, and achievements."
+   },
+   {
+    "t": "p",
+    "text": "Heritage: Preserving traditions and passing them on to future generations."
+   },
+   {
+    "t": "p",
+    "text": "Inclusivity: Valuing the contributions of all sectors of the community."
+   },
+   {
+    "t": "p",
+    "text": "Sustainability: Ensuring that cultural practices and resources are safeguarded for the long term."
+   },
+   {
+    "t": "p",
+    "text": "Innovation: Promoting creativity and growth while respecting tradition."
+   }
+  ],
+  "bgs": []
+ }
+}

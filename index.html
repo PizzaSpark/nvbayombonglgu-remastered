@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon-remaster.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-remaster.png" />
+    <meta name="theme-color" content="#123d2c" />
+    <meta name="robots" content="noindex" />
+    <meta name="description" content="The Official Website of the Municipality of Bayombong, Nueva Vizcaya — remastered. Toggle between the original design and the remaster at any time." />
+    <meta property="og:title" content="Municipality of Bayombong, Nueva Vizcaya" />
+    <meta property="og:description" content="Same information, rebuilt for today: offices, officials, downloadable forms, tourism and more." />
+    <meta property="og:image" content="/og.jpg" />
+    <title>Municipality of Bayombong, Nueva Vizcaya</title>
+    <script>
+      // Apply design + theme before first paint to avoid a flash.
+      (function () {
+        try {
+          var q = new URLSearchParams(location.search).get('design');
+          var d = q || localStorage.getItem('bayombong-design') || 'remastered';
+          document.documentElement.dataset.design = d;
+          var t = localStorage.getItem('bayombong-theme');
+          if (d !== 'classic' && (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches))) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

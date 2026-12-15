@@ -62,11 +62,22 @@ def fetch_asset(rel):
     save(rel, data)
 
 
+def presized(url):
+    """Images the original already gets resized by its CDN (e.g. .../cdn-cgi/image/w=375,h=362/...).
+    Their layout depends on that exact size, so <img> tags keep them as they are."""
+    return 'cdn-cgi/image/' in url and re.search(r'[,/]w=\d+', url) is not None
+
+
 def local_media(text):
     """Background images and other remote media -> the optimized local copy."""
     for url, a in MEDIA.items():
         for v in (url, url.replace('&', '&amp;')):
-            if v in text:
+            if v not in text:
+                continue
+            if presized(url):  # only as a CSS background, where it is scaled to fit anyway
+                for q in ('url(', 'url("', "url('", 'url(&quot;'):
+                    text = text.replace(q + v, q + a['src'])
+            else:
                 text = text.replace(v, a['src'])
     return text
 
@@ -128,7 +139,7 @@ def rewrite(slug, html):
             return tag
         url = unescape(s.group(1))
         hit = MEDIA.get(url) or MEDIA.get(url.split('?')[0])
-        if not hit:
+        if not hit or presized(url):
             return tag
         tag = re.sub(r'\s(?:srcset|sizes)=([\'"]).*?\1', '', tag)
         return tag.replace(s.group(1), hit['src'])

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link } from '@tanstack/react-router'
 import {
-  ArrowRight, ArrowUpRight, Building2, CreditCard, Download, FileSignature, Mail, MapPin, Search,
+  ArrowRight, ArrowUpRight, Building2, CreditCard, Download, FileSignature, Mail, MapPin, Phone, Radio, Search, Siren,
 } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -9,7 +9,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { InputGroup, InputGroupAddon, InputGroupInput } from '@/components/ui/input-group'
 import { ASSETS, OFFICES, officeBySlug } from '@/content/site'
 import { useContent } from '@/content/query'
-import { contact } from '@/content/structured'
+import { contact, hotlines, radioFrequency, tel } from '@/content/structured'
 import { type Section } from '@/content/structured'
 import { Container, DocLink, EmptyNotice, FacebookIcon, Linkify, PageHeader, SectionTitle, Zoomable } from '../ui'
 import { hasContent } from '../RemasteredLayout'
@@ -233,10 +233,43 @@ function OfficeSection({ s }: { s: Section }) {
   )
 }
 
+export function EmergencyHotlines() {
+  return (
+    <section id="hotlines-section" aria-labelledby="hotlines" className="scroll-mt-28 rounded-2xl border border-red-600/20 bg-red-50/60 p-5 sm:p-6 dark:border-red-400/20 dark:bg-red-950/20">
+      <div className="flex flex-wrap items-end justify-between gap-2">
+        <h2 id="hotlines" className="scroll-mt-28 flex items-center gap-2 font-heading text-2xl font-semibold"><Siren className="size-6 text-red-600 dark:text-red-400" /> Emergency hotlines</h2>
+        <p className="flex items-center gap-1.5 text-sm text-muted-foreground"><Radio className="size-4" /> Radio frequency <span className="font-semibold text-foreground tabular-nums">{radioFrequency}</span></p>
+      </div>
+      <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {hotlines.map((h) => (
+          <li key={h.agency} className="flex flex-col gap-2 rounded-xl border bg-card p-4">
+            <div>
+              <p className="font-semibold">{h.agency}</p>
+              <p className="text-xs text-muted-foreground">{h.name}</p>
+            </div>
+            <div className="mt-auto flex flex-wrap gap-2">
+              {h.numbers.map((n) => (
+                <Button key={n} asChild size="sm" variant={n === '911' ? 'destructive' : 'outline'} className="tabular-nums">
+                  <a href={tel(n)} aria-label={`Call ${h.agency} at ${n}`}><Phone /> {n}</a>
+                </Button>
+              ))}
+            </div>
+            {h.note && <p className="text-xs text-muted-foreground">{h.note}</p>}
+          </li>
+        ))}
+      </ul>
+      <p className="mt-3 text-xs text-muted-foreground">Tap a number to call it from your phone.</p>
+    </section>
+  )
+}
+
 export function Contact() {
   return (
     <>
-      <PageHeader eyebrow="Contact us" title="Get in touch" lead="Visit, message, or find the right office’s e-mail address." />
+      <PageHeader eyebrow="Contact us" title="Get in touch" lead="Emergency hotlines, the Municipal Hall’s address, and every office’s e-mail address." />
+      <Container className="mt-12">
+        <EmergencyHotlines />
+      </Container>
       <Container className="mt-12 grid gap-8 lg:grid-cols-[1fr_1.3fr]">
         <div className="grid content-start gap-4">
           <Card className="gap-2 p-6">

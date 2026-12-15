@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useNavigate } from '@tanstack/react-router'
 import {
-  ArrowUpRight, FileText, Globe, Landmark, MapPin, Menu, Moon, Mountain, Search, Sun,
+  ArrowUpRight, FileText, Globe, Landmark, MapPin, Menu, Moon, Mountain, Phone, Search, Sun,
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import {
@@ -266,6 +266,7 @@ export function RemasteredLayout({ children }: { children: ReactNode }) {
             <p className="mt-5 font-heading text-xl font-semibold text-white">Municipality of Bayombong</p>
             <p className="mt-1 text-sm">The capital town of Nueva Vizcaya — the educational center of the province.</p>
             <p className="mt-4 flex items-start gap-2 text-sm"><MapPin className="mt-0.5 size-4 shrink-0 text-gold" />{contact.address}</p>
+            <Link to="/contact" hash="hotlines" className="mt-3 inline-flex items-center gap-2 rounded-full bg-red-600 px-3 py-1.5 text-sm font-semibold text-white transition hover:bg-red-700"><Phone className="size-4" /> Emergency hotlines</Link>
           </div>
           <FooterCol title="Residents" links={[
             { to: contact.online, label: 'Online transactions', external: true },

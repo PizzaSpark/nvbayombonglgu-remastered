@@ -24,6 +24,17 @@ export const contact = {
   online: 'https://www.filipizen.com/partners/nuevavizcaya_bayombong',
 }
 
+/** Emergency hotlines. On the original these exist only inside a graphic on the Contact page. */
+export const hotlines: { agency: string; name: string; numbers: string[]; note?: string }[] = [
+  { agency: 'MDRRMO', name: 'Municipal Disaster Risk Reduction and Management Office', numbers: ['0917-658-4579'] },
+  { agency: 'PNP', name: 'Philippine National Police', numbers: ['0915-311-6455'] },
+  { agency: 'BFP', name: 'Bureau of Fire Protection', numbers: ['0915-172-1574'] },
+  { agency: 'Red Cross', name: 'Philippine Red Cross', numbers: ['0917-507-9950'] },
+  { agency: 'PDRRMO', name: 'Provincial Disaster Risk Reduction and Management Office', numbers: ['0917-122-7150', '911'], note: '911 works anywhere in Nueva Vizcaya' },
+]
+export const radioFrequency = '152.820 MHz'
+export const tel = (n: string) => 'tel:' + (n.length <= 3 ? n : '+63' + n.replace(/\D/g, '').slice(1))
+
 /** Builds every structured view of the scraped pages. Called once per content load. */
 export function buildContent(pages: Record<string, RawPage>) {
   const blocks = (slug: string) => pages[slug]?.blocks ?? []

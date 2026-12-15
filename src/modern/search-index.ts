@@ -25,6 +25,7 @@ export const PAGE_LINKS: { label: string; to: string; hint: string }[] = [
   { label: 'Demographic & Economic Profile', to: '/demographic-and-economic-profile', hint: 'Tourism · About' },
   { label: 'Culture & Tourism Vision', to: '/tourism-mission-vision', hint: 'Tourism · About' },
   { label: 'Contact', to: '/contact', hint: 'Address, map & email directory' },
+  { label: 'Emergency hotlines', to: '/contact', hint: 'MDRRMO, PNP, BFP, Red Cross, 911' },
   { label: 'Remaster report', to: '/stats', hint: 'Speed test, what changed, credits' },
 ]
 

@@ -136,7 +136,7 @@ export function RemasteredLayout({ children }: { children: ReactNode }) {
         <div className="mx-auto flex h-8 max-w-7xl items-center gap-3 px-4 pr-40 sm:px-6">
           <span className="font-bold tracking-wider text-white">GOVPH</span>
           <span className="hidden sm:inline">Republic of the Philippines · Province of Nueva Vizcaya</span>
-          <a href="https://nvbayombonglgu.com/" className="ml-auto hidden underline-offset-2 hover:text-white hover:underline md:inline">Unofficial redesign concept · official site ↗</a>
+          <a href="https://nvbayombonglgu.com/" className="ml-auto hidden underline-offset-2 hover:text-white hover:underline lg:inline">Unofficial concept · official site ↗</a>
         </div>
       </div>
 

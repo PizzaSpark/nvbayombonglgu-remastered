@@ -1,5 +1,14 @@
 {
-  "measuredOn": "",
-  "how": "",
-  "rows": []
+  "measuredOn": "15 December 2026 in desktop Chrome on the same connection: homepage of nvbayombonglgu.com vs. this site. Times are the median of three repeat visits; sizes are the full first-visit download, compressed as sent",
+  "how": "Measured in a regular browser with its built-in Performance API. Page weight includes the original's photos served from its image hosts.",
+  "rows": [
+    { "metric": "Homepage download size", "original": 6593, "remaster": 738, "unit": "KB", "better": "lower", "note": "Everything a first-time visitor downloads" },
+    { "metric": "Images on the homepage", "original": 6173, "remaster": 411, "unit": "KB", "better": "lower", "note": "Three aerial photos alone are 5.6 MB on the original" },
+    { "metric": "Requests", "original": 53, "remaster": 13, "unit": "", "better": "lower", "note": "Files the browser has to fetch" },
+    { "metric": "JavaScript", "original": 261, "remaster": 213, "unit": "KB", "better": "lower", "note": "The remaster’s includes search, routing and caching" },
+    { "metric": "Server response (TTFB)", "original": 268, "remaster": 69, "unit": "ms", "better": "lower" },
+    { "metric": "First content on screen (FCP)", "original": 444, "remaster": 288, "unit": "ms", "better": "lower" },
+    { "metric": "Main content on screen (LCP)", "original": 728, "remaster": 288, "unit": "ms", "better": "lower", "note": "When the biggest element, the hero, is painted" },
+    { "metric": "All site images", "original": 64.9, "remaster": 17.6, "unit": "MB", "better": "lower", "note": "Every image across all 39 pages, after conversion to WebP" }
+  ]
 }

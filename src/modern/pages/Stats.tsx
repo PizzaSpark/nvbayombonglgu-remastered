@@ -84,12 +84,13 @@ function SpeedTest() {
     setRunning(true)
     setOrig({ state: 'loading', ms: 0 })
     setRem(idle)
-    const bust = `?speedtest=${Date.now()}`
+    // Plain URLs, exactly as a visitor would open them: a cache-busting query string
+    // would skip the original site's page cache and make it look slower than it is.
     // One at a time so the two pages never compete for bandwidth.
-    const o = await timeFrame(oRef.current, ORIGINAL + bust, false, (ms) => setOrig({ state: 'loading', ms }))
+    const o = await timeFrame(oRef.current, ORIGINAL, false, (ms) => setOrig({ state: 'loading', ms }))
     setOrig({ state: 'done', ms: o })
     setRem({ state: 'loading', ms: 0 })
-    const r = await timeFrame(rRef.current, '/' + bust, true, (ms) => setRem({ state: 'loading', ms }))
+    const r = await timeFrame(rRef.current, '/', true, (ms) => setRem({ state: 'loading', ms }))
     setRem({ state: 'done', ms: r })
     setRunning(false)
   }

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
-import { Link, NavLink, useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from '@tanstack/react-router'
 import {
   ArrowUpRight, FileText, Globe, Landmark, MapPin, Menu, Moon, Mountain, Search, Sun,
 } from 'lucide-react'
@@ -14,14 +14,17 @@ import {
 import { Separator } from '@/components/ui/separator'
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
-import { ASSETS, OFFICES, img, pages } from '@/content/site'
+import { ASSETS, OFFICES, img } from '@/content/site'
+import { useContent } from '@/content/query'
+import type { Content } from '@/content/structured'
 import { contact } from '@/content/structured'
 import { GOV_LINKS } from '@/content/gov'
 import { useDesign } from '@/hooks/use-design'
 import { buildIndex } from './search-index'
+import { useSafeTriangle } from './use-safe-triangle'
 import { cn } from '@/lib/utils'
 
-const hasContent = (slug: string) => (pages[slug]?.blocks ?? []).some((b) => b.t !== 'h1')
+const hasContent = (pages: Content['pages'], slug: string) => (pages[slug]?.blocks ?? []).some((b) => b.t !== 'h1')
 
 const ABOUT = [
   { to: '/list-of-lgu-officials', label: 'LGU Officials', desc: 'Vice mayor, councilors & ex-officio members' },
@@ -49,7 +52,7 @@ function Brand({ className }: { className?: string }) {
       <img src={img(ASSETS.townSeal, 'sm')} alt="" width={40} height={40} className="size-10 rounded-full bg-white object-contain p-0.5 ring-1 ring-black/5" />
       <span className="leading-tight">
         <span className="block font-heading text-lg font-semibold tracking-tight">Bayombong</span>
-        <span className="block text-[0.7rem] font-medium tracking-wide text-muted-foreground uppercase">Nueva Vizcaya · LGU</span>
+        <span className="block text-[0.7rem] font-medium tracking-wide whitespace-nowrap text-muted-foreground uppercase">Nueva Vizcaya · LGU</span>
       </span>
     </Link>
   )
@@ -71,7 +74,8 @@ function MenuCard({ to, label, desc, external }: { to: string; label: string; de
 
 function SearchDialog({ open, setOpen }: { open: boolean; setOpen: (o: boolean) => void }) {
   const navigate = useNavigate()
-  const items = useMemo(buildIndex, [])
+  const content = useContent()
+  const items = useMemo(() => buildIndex(content), [content])
   const groups = useMemo(() => [...new Set(items.map((i) => i.group))], [items])
   return (
     <CommandDialog open={open} onOpenChange={setOpen} title="Search the site" description="Find pages, offices, forms and places">
@@ -87,7 +91,7 @@ function SearchDialog({ open, setOpen }: { open: boolean; setOpen: (o: boolean) 
                 onSelect={() => {
                   setOpen(false)
                   if (i.external) window.open(i.to, '_blank', 'noopener')
-                  else navigate(i.to)
+                  else navigate({ to: i.to })
                 }}
               >
                 <span className="truncate">{i.label}</span>
@@ -115,6 +119,12 @@ function ThemeButton() {
 export function RemasteredLayout({ children }: { children: ReactNode }) {
   const [searchOpen, setSearchOpen] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
+  const nav = useSafeTriangle()
+
+  // Tells the speed test on the report page (which loads this site in a frame) that content has rendered.
+  useEffect(() => {
+    if (window.parent !== window) window.parent.postMessage({ type: 'bayombong-ready' }, location.origin)
+  }, [])
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -136,33 +146,33 @@ export function RemasteredLayout({ children }: { children: ReactNode }) {
         <div className="mx-auto flex h-8 max-w-7xl items-center gap-3 px-4 pr-40 sm:px-6">
           <span className="font-bold tracking-wider text-white">GOVPH</span>
           <span className="hidden sm:inline">Republic of the Philippines · Province of Nueva Vizcaya</span>
-          <a href="https://nvbayombonglgu.com/" className="ml-auto hidden underline-offset-2 hover:text-white hover:underline lg:inline">Unofficial concept · official site ↗</a>
+          <Link to="/stats" className="ml-auto font-semibold text-gold underline-offset-2 hover:underline">Remaster report</Link>
         </div>
       </div>
 
       <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur-lg supports-[backdrop-filter]:bg-background/70">
         <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 pr-[84px] pl-4 sm:pr-[150px] sm:pl-6">
           <Brand />
-          <NavigationMenu className="ml-4 hidden lg:flex" viewport={false}>
+          <NavigationMenu className="ml-4 hidden lg:flex" viewport={false} value={nav.value} onValueChange={nav.onValueChange}>
             <NavigationMenuList>
-              <NavigationMenuItem>
-                <NavigationMenuTrigger>About</NavigationMenuTrigger>
+              <NavigationMenuItem value="about">
+                <NavigationMenuTrigger {...nav.triggerProps('about')}>About</NavigationMenuTrigger>
                 <NavigationMenuContent>
                   <div className="grid w-[460px] grid-cols-2 gap-1 p-1">
                     {ABOUT.map((a) => <MenuCard key={a.to} {...a} />)}
                   </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
-              <NavigationMenuItem>
-                <NavigationMenuTrigger>Services</NavigationMenuTrigger>
+              <NavigationMenuItem value="services">
+                <NavigationMenuTrigger {...nav.triggerProps('services')}>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
                   <div className="grid w-[340px] gap-1 p-1">
                     {SERVICES.map((a) => <MenuCard key={a.to} {...a} />)}
                   </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
-              <NavigationMenuItem>
-                <NavigationMenuTrigger>Offices</NavigationMenuTrigger>
+              <NavigationMenuItem value="offices">
+                <NavigationMenuTrigger {...nav.triggerProps('offices')}>Offices</NavigationMenuTrigger>
                 <NavigationMenuContent>
                   <div className="w-[640px] p-1">
                     <div className="grid grid-cols-2 gap-0.5">
@@ -180,8 +190,8 @@ export function RemasteredLayout({ children }: { children: ReactNode }) {
                   </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
-              <NavigationMenuItem>
-                <NavigationMenuTrigger>Tourism</NavigationMenuTrigger>
+              <NavigationMenuItem value="tourism">
+                <NavigationMenuTrigger {...nav.triggerProps('tourism')}>Tourism</NavigationMenuTrigger>
                 <NavigationMenuContent>
                   <div className="grid w-[420px] grid-cols-[150px_1fr] gap-2 p-1">
                     <NavigationMenuLink asChild className="h-full flex-col items-start justify-end overflow-hidden bg-cover bg-center p-3 text-white" style={{ backgroundImage: `linear-gradient(to top, rgb(0 0 0 / .7), transparent), url(${img(ASSETS.aerials[1], 'sm')})` }}>
@@ -195,7 +205,7 @@ export function RemasteredLayout({ children }: { children: ReactNode }) {
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-                  <NavLink to="/contact">Contact</NavLink>
+                  <Link to="/contact">Contact</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
             </NavigationMenuList>
@@ -262,6 +272,7 @@ export function RemasteredLayout({ children }: { children: ReactNode }) {
             { to: '/downloadables', label: 'Downloadable forms' },
             { to: '/offices', label: 'Local offices' },
             { to: '/contact', label: 'Contact & directory' },
+            { to: '/stats', label: 'Remaster report' },
           ]} icon={<FileText className="size-4" />} />
           <FooterCol title="Government" links={[
             { to: '/list-of-lgu-officials', label: 'LGU officials' },
@@ -274,7 +285,7 @@ export function RemasteredLayout({ children }: { children: ReactNode }) {
         <div className="border-t border-white/10">
           <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-5 text-xs text-white/60 sm:flex-row sm:items-center sm:px-6">
             <span>Republic of the Philippines. All content is in the public domain unless otherwise stated.</span>
-            <span className="sm:ml-auto">About GOVPH: learn more about the Philippine government, its structure and the people behind it.</span>
+            <span className="sm:ml-auto">Unofficial concept remaster · <a href="https://nvbayombonglgu.com/" className="underline hover:text-white">official site ↗</a> · <Link to="/stats" className="underline hover:text-white">remaster report</Link></span>
           </div>
         </div>
       </footer>

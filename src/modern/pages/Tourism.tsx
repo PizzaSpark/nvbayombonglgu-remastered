@@ -1,8 +1,8 @@
 import { useState, type ReactNode } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { Link } from '@tanstack/react-router'
 import {
-  ArrowRight, Bed, Bike, Building, Bus, Calendar, Car, Church, Coffee, Flower2, Landmark, Leaf, Mail, MapPin, Mountain, Phone,
-  Plane, Search, Sparkles, Sprout, Thermometer, TreePine, UtensilsCrossed, Waves, Languages, Clock, ShieldAlert,
+  ArrowRight, Bed, Bike, Building, Bus, Calendar, Car, Coffee, Landmark, Mail, MapPin, Mountain, Phone,
+  Plane, Search, Sparkles, Thermometer, UtensilsCrossed, Languages, Clock, ShieldAlert,
 } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -11,8 +11,10 @@ import { InputGroup, InputGroupAddon, InputGroupInput } from '@/components/ui/in
 import { ScrollArea, ScrollBar } from '@/components/ui/scroll-area'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { ASSETS, img, route } from '@/content/site'
-import { articleOf, attractions, eateries, festivals, foodIntro, lodgingIntro, lodgings, tourismAbout, travel } from '@/content/structured'
+import { ASSETS, img, imgSize, route } from '@/content/site'
+import { useContent } from '@/content/query'
+import type { Attraction } from '@/content/structured'
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog'
 import { titleCase } from '../search-index'
 import { Container, Prose, SectionTitle, Zoomable } from '../ui'
 import { cn } from '@/lib/utils'
@@ -43,7 +45,7 @@ function TourismShell({ title, lead, eyebrow, children, big }: { title: string; 
         <ScrollArea className="w-full">
           <Container className="flex gap-1 py-2">
             {NAV.map((n) => (
-              <NavLink key={n.to} to={n.to} end className={({ isActive }) => cn('shrink-0 rounded-full px-4 py-1.5 text-sm font-medium transition', isActive ? 'bg-primary text-primary-foreground' : 'hover:bg-muted')}>{n.label}</NavLink>
+              <Link key={n.to} to={n.to} activeOptions={{ exact: true }} className="shrink-0 rounded-full px-4 py-1.5 text-sm font-medium transition hover:bg-muted data-[status=active]:bg-primary data-[status=active]:text-primary-foreground">{n.label}</Link>
             ))}
           </Container>
           <ScrollBar orientation="horizontal" />
@@ -55,6 +57,7 @@ function TourismShell({ title, lead, eyebrow, children, big }: { title: string; 
 }
 
 export function TourismHome() {
+  const { attractions, eateries, lodgings } = useContent()
   const cards = [
     { to: '/tourist-attractions', icon: Mountain, title: 'Attractions', desc: `${attractions.length} hills, falls, farms and heritage sites.` },
     { to: '/festival-events', icon: Sparkles, title: 'Festivals', desc: 'The Bayongyong Festival and 25 barangay fiestas.' },
@@ -93,6 +96,7 @@ export function TourismHome() {
 }
 
 export function TourismAbout() {
+  const { tourismAbout } = useContent()
   const icons = [Landmark, MapPin, Building, Sparkles]
   return (
     <TourismShell title="About Bayombong" lead={tourismAbout.intro}>
@@ -118,6 +122,7 @@ export function TourismAbout() {
 }
 
 export function TourismArticle({ slug, title }: { slug: string; title: string }) {
+  const { articleOf } = useContent()
   return (
     <TourismShell title={title} eyebrow="About Bayombong">
       <Container className="max-w-3xl">
@@ -128,46 +133,48 @@ export function TourismArticle({ slug, title }: { slug: string; title: string })
   )
 }
 
-function attractionIcon(name: string) {
-  if (/FALLS/.test(name)) return Waves
-  if (/HILL|MOUNTAIN/.test(name)) return Mountain
-  if (/CATHEDRAL/.test(name)) return Church
-  if (/MUSEUM|SHRINE/.test(name)) return Landmark
-  if (/FLOWER/.test(name)) return Flower2
-  if (/WELLNESS/.test(name)) return Leaf
-  if (/AGRI|FARM/.test(name)) return Sprout
-  return TreePine
+function AttractionCard({ a, i }: { a: Attraction; i: number }) {
+  const [open, setOpen] = useState(false)
+  const name = titleCase(a.name)
+  return (
+    <article className="group overflow-hidden rounded-2xl border bg-card transition hover:shadow-md">
+      <button type="button" onClick={() => setOpen(true)} className="relative block aspect-[16/10] w-full overflow-hidden bg-muted focus-visible:outline-none" aria-label={`Details: ${name}`}>
+        <img src={img(a.photo, 'sm')} alt={name} loading="lazy" {...imgSize(a.photo)} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.04]" />
+        <span className="absolute top-3 left-3 rounded-full bg-black/40 px-2.5 py-0.5 font-mono text-xs text-white backdrop-blur">{String(i + 1).padStart(2, '0')}</span>
+      </button>
+      <div className="flex items-center justify-between gap-2 p-4">
+        <h2 className="font-heading text-lg leading-tight font-semibold">{name}</h2>
+        <div className="flex shrink-0 items-center">
+          {a.detail && <Button variant="ghost" size="sm" onClick={() => setOpen(true)}>Details</Button>}
+          <a href={`https://maps.google.com/?q=${encodeURIComponent(name + ', Bayombong, Nueva Vizcaya')}`} target="_blank" rel="noreferrer" className="rounded-full p-2 text-muted-foreground hover:bg-muted hover:text-foreground" aria-label={`Map of ${name}`}><MapPin className="size-4" /></a>
+        </div>
+      </div>
+      <Dialog open={open} onOpenChange={setOpen}>
+        <DialogContent className="max-h-[94vh] w-auto max-w-[96vw] overflow-auto p-2 sm:max-w-[min(96vw,1100px)]">
+          <DialogTitle className="sr-only">{name}</DialogTitle>
+          <DialogDescription className="sr-only">Attraction details</DialogDescription>
+          <img src={img(a.detail ?? a.photo)} alt={name} className="mx-auto max-h-[86vh] w-auto rounded-lg object-contain" />
+        </DialogContent>
+      </Dialog>
+    </article>
+  )
 }
-const ATTR_TONES = ['from-emerald-700 to-emerald-900', 'from-amber-600 to-orange-800', 'from-teal-600 to-cyan-900', 'from-lime-700 to-green-900', 'from-rose-600 to-rose-900', 'from-sky-600 to-indigo-900']
 
 export function Attractions() {
+  const { attractions } = useContent()
   return (
     <TourismShell title="Tourist attractions" lead="Hills, waterfalls, flower farms, heritage landmarks and agri-tourism parks across Bayombong.">
       <Container>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {attractions.map((a, i) => {
-            const Icon = attractionIcon(a.name)
-            return (
-              <article key={a.name} className="group overflow-hidden rounded-2xl border bg-card transition hover:shadow-md">
-                <div className={cn('relative grid aspect-[16/10] place-items-center bg-gradient-to-br text-white', ATTR_TONES[i % ATTR_TONES.length])}>
-                  <Icon className="size-14 opacity-90 transition group-hover:scale-110" strokeWidth={1.4} />
-                  <span className="absolute top-3 left-3 rounded-full bg-black/25 px-2.5 py-0.5 font-mono text-xs backdrop-blur">{String(i + 1).padStart(2, '0')}</span>
-                </div>
-                <div className="flex items-center justify-between gap-2 p-4">
-                  <h2 className="font-heading text-lg leading-tight font-semibold">{titleCase(a.name)}</h2>
-                  <a href={`https://maps.google.com/?q=${encodeURIComponent(titleCase(a.name) + ', Bayombong, Nueva Vizcaya')}`} target="_blank" rel="noreferrer" className="shrink-0 rounded-full p-2 text-muted-foreground hover:bg-muted hover:text-foreground" aria-label={`Map of ${titleCase(a.name)}`}><MapPin className="size-4" /></a>
-                </div>
-              </article>
-            )
-          })}
+          {attractions.map((a, i) => <AttractionCard key={a.name} a={a} i={i} />)}
         </div>
-        <p className="mt-6 text-sm text-muted-foreground">Photos for these attractions are unavailable on the source website (its image host currently refuses access), so illustrated cards are shown instead.</p>
       </Container>
     </TourismShell>
   )
 }
 
 export function Festivals() {
+  const { festivals } = useContent()
   const [q, setQ] = useState('')
   const fiestas = festivals.fiestas.filter((f) => `${f.barangay} ${f.festival} ${f.date}`.toLowerCase().includes(q.toLowerCase()))
   return (
@@ -231,6 +238,7 @@ export function Festivals() {
 const MODE_ICONS: Record<string, typeof Bus> = { 'By Bus': Bus, 'By Private Vehicle': Car, 'By Air + Land': Plane, 'Local Transport': Bike }
 const PRACTICAL_ICONS = [Phone, ShieldAlert, Building, Clock, Thermometer, Languages]
 export function TravelInfo() {
+  const { travel } = useContent()
   return (
     <TourismShell title="Travel information" lead="Everything you need to plan your trip to Bayombong, Nueva Vizcaya.">
       <Container>
@@ -299,6 +307,7 @@ export function TravelInfo() {
 }
 
 export function FoodDining() {
+  const { eateries, foodIntro } = useContent()
   const [q, setQ] = useState('')
   const types = ['All', ...new Set(eateries.map((e) => e.type))]
   return (
@@ -306,9 +315,12 @@ export function FoodDining() {
       <Container>
         <Tabs defaultValue="All">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <TabsList className="h-11">
-              {types.map((t) => <TabsTrigger key={t} value={t} className="gap-2 px-4">{t === 'Coffee Shop' ? <Coffee className="size-4" /> : t === 'Restaurant' ? <UtensilsCrossed className="size-4" /> : null}{t}<Badge variant="secondary" className="ml-1">{t === 'All' ? eateries.length : eateries.filter((e) => e.type === t).length}</Badge></TabsTrigger>)}
-            </TabsList>
+            <ScrollArea className="max-w-full pb-2">
+              <TabsList className="h-11">
+                {types.map((t) => <TabsTrigger key={t} value={t} className="gap-2 px-4">{t === 'Coffee Shop' ? <Coffee className="size-4" /> : t === 'Restaurant' ? <UtensilsCrossed className="size-4" /> : null}{t}<Badge variant="secondary" className="ml-1">{t === 'All' ? eateries.length : eateries.filter((e) => e.type === t).length}</Badge></TabsTrigger>)}
+              </TabsList>
+              <ScrollBar orientation="horizontal" />
+            </ScrollArea>
             <InputGroup className="h-11 max-w-xs rounded-full">
               <InputGroupAddon><Search /></InputGroupAddon>
               <InputGroupInput value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name or street" aria-label="Search establishments" />
@@ -340,6 +352,7 @@ export function FoodDining() {
 }
 
 export function Accommodations() {
+  const { lodgingIntro, lodgings } = useContent()
   const [q, setQ] = useState('')
   const rows = lodgings.filter((l) => `${l.name} ${l.address}`.toLowerCase().includes(q.toLowerCase()))
   return (

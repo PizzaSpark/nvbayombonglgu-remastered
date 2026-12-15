@@ -1,16 +1,17 @@
-import { Link } from 'react-router-dom'
+import { Link } from '@tanstack/react-router'
 import { ArrowRight, Award, Droplets, Eye, HandHeart, Target, Trees, Waves } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { ASSETS, img } from '@/content/site'
-import { mayor, missionVision, officials, sealSymbols } from '@/content/structured'
+import { useContent } from '@/content/query'
 import { Container, FacebookIcon, PageHeader, SectionTitle, Zoomable } from '../ui'
 
 const ABOUT = 'About'
 const aboutCrumb = [{ to: '/about-us', label: ABOUT }]
 
 export function AboutHub() {
+  const { officials } = useContent()
   const links = [
     { to: '/list-of-lgu-officials', title: 'LGU Officials', desc: 'The vice mayor and members of the Sangguniang Bayan.', image: officials[0]?.photo },
     { to: '/mayors-corner', title: "Mayor's Corner", desc: 'A message from the mayor and the awards the town has earned.', image: ASSETS.mayorPhoto },
@@ -39,6 +40,7 @@ export function AboutHub() {
 const honor = (n: string) => n.replace(/^HON\.\s*/, '')
 
 export function Officials() {
+  const { officials, mayor } = useContent()
   const [vice, ...rest] = officials
   const councilors = rest.filter((o) => /Sangguniang Bayan Member/i.test(o.role))
   const exOfficio = rest.filter((o) => !/Sangguniang Bayan Member/i.test(o.role))
@@ -95,6 +97,7 @@ function PersonCard({ name, role, photo }: { name: string; role: string; photo: 
 }
 
 export function MayorsCorner() {
+  const { mayor } = useContent()
   return (
     <>
       <section className="relative overflow-hidden border-b bg-forest text-white">
@@ -135,6 +138,7 @@ export function MayorsCorner() {
 }
 
 export function MissionVision() {
+  const { missionVision } = useContent()
   return (
     <>
       <PageHeader eyebrow="Our commitment" title="Mission & Vision" crumbs={aboutCrumb} image={ASSETS.aerials[0]} />
@@ -157,6 +161,7 @@ export function MissionVision() {
 
 const SEAL_ICONS = [HandHeart, Waves, Droplets, Trees]
 export function Seal() {
+  const { sealSymbols } = useContent()
   return (
     <>
       <PageHeader eyebrow="Seal symbolism" title="Official Seal & Symbol" lead="Bayombong Municipality Seal Symbolism — every element points back to the origin of the town’s name." crumbs={aboutCrumb} />

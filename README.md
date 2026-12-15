@@ -8,20 +8,23 @@ remastered: same information, but faster, easier to read, and easier to use.
 
 ## Two designs, one toggle
 
-The switch in the top-right corner flips the whole site between:
+The switch in the top-right corner flips between two copies of the same page:
 
-- **Original** — a faithful rebuild of the current WordPress/Elementor look (Astra header, beige
-  pages, Great Vibes and Helvetica headings, dark GOVPH footer). Even the tab titles
-  (`… - nvbayombonglgu.com`) and the favicon match the live site.
-- **Remastered** — a new design built with shadcn/ui. It has its own tab titles and favicon.
+- **Original** is a **1:1 mirror** of the live WordPress site, under `/classic/`. It uses the
+  original's own HTML, Astra/Elementor CSS, fonts and JavaScript, saved locally, so everything
+  behaves exactly like the original: menu animations, Elementor entrance animations, the
+  lightbox, the OSCA image carousel, the food tabs, the mobile menu and the scroll-to-top button.
+  The only changes are: links and assets point at the local copy, images use the optimized WebP
+  files, the Hostinger tracking script and emoji script are removed, pages are `noindex`, and
+  the toggle is added. Built by `scripts/mirror-classic.py`.
+- **Remastered** is the new app built with shadcn/ui, TanStack Router and TanStack Query.
 
 Your choice is remembered. You can also link straight to a design with `?design=classic` or
 `?design=remastered`.
 
-Both designs read the **same content**: everything was scraped from the live site into
-`src/content/pages.raw.json`. That covers all 39 pages, including the 18 office pages and the
-tourism mini-site. `src/content/structured.ts` turns it into structured data (officials, forms,
-festivals, eateries, lodging…).
+The remaster reads the content scraped from the live site (`src/content/pages.raw.json`): all 39
+pages, including the 18 office pages and the tourism mini-site. `src/content/structured.ts`
+turns it into structured data (officials, forms, festivals, eateries, lodging…).
 
 ## What the remaster improves
 
@@ -34,23 +37,26 @@ festivals, eateries, lodging…).
   "being prepared" states for the 9 offices that are blank on the original.
 - **Filterable directories:** searchable forms, barangay fiestas, food (with type tabs), and
   lodging with tap-to-call and tap-to-email buttons.
-- **Images are 4× lighter:** 61 MB of originals became 14 MB of WebP, with 640 px thumbnails for
+- **Instant navigation:** TanStack Router preloads a page's code and data when you hover or focus
+  its link. TanStack Query fetches the content once (a content-hashed JSON file), keeps it in
+  memory and persists it to localStorage, so repeat visits render with no network wait.
+- **Remaster report** (`/stats`): a live speed test against the official site, measured numbers,
+  what changed, what could still be improved, and credits.
+- **Images are 4× lighter:** about 65 MB of originals became about 18 MB of WebP, with 640 px thumbnails for
   grids, lazy loading, and a lightbox for full size.
 - **Accessibility:** real alt text (the original uses filenames such as
   "Bay Gg DWxOoNMrGVIB5XED"), a skip link, keyboard-friendly menus and dialogs, and good contrast.
 - **Fixes:** text-encoding glitches (`u20b1` is now ₱, `u2192` is now →), the food list that
   appeared three times on the original, and dead image links.
-- Dark mode, a responsive mobile menu, each design loaded only when you view it, and
-  view-transition animation between designs.
-
-The 13 tourist-attraction photos are broken on the live site itself (their image host returns
-401), so the remaster shows illustrated cards instead.
+- **Forgiving menus:** a "safe triangle" keeps a submenu open while the mouse moves diagonally
+  toward it, instead of opening the neighbouring menu.
+- Dark mode and a mobile layout checked at 375 px on every page.
 
 ## Stack
 
-Vite · React 19 · TypeScript · Tailwind CSS v4 · shadcn/ui (Radix) · React Router · lucide icons ·
-self-hosted fonts (Fraunces, Plus Jakarta Sans, and Poppins / Great Vibes / DM Serif Display for
-the original look).
+Vite · React 19 · TypeScript · Tailwind CSS v4 · shadcn/ui (Radix) · TanStack Router ·
+TanStack Query (with localStorage persistence) · lucide icons · self-hosted Fraunces and
+Plus Jakarta Sans.
 
 ```bash
 npm install
@@ -63,9 +69,18 @@ npm run build
 ```bash
 python scripts/scrape.py src/content/pages.raw.json               # scrape all pages
 node scripts/optimize-media.mjs src/content/pages.raw.json ./.dl  # download + convert images
+python scripts/mirror-classic.py                                  # rebuild the 1:1 original under public/classic/
+node -e "const p=require('./src/content/pages.raw.json');const o={};for(const[s,v]of Object.entries(p))o[v.url]=s;require('fs').writeFileSync('src/content/routes.json',JSON.stringify(o,null,1))"
 ```
+
+If pages are added or removed, also update the page list in the inline script in `index.html`.
 
 ## Deploy
 
-Deployed on Vercel as a static SPA (`vercel.json` rewrites routes to `index.html` and caches media
-for a year).
+Deployed on Vercel. `vercel.json` serves the app for every route except `/classic/`, `/media/` and
+`/assets/`, and caches hashed files and media for a year.
+
+## Credits
+
+Remastered by **Sean Godric Reyes**, full-stack developer from Solano, Nueva Vizcaya ·
+[seanti.is-a.dev](https://seanti.is-a.dev)

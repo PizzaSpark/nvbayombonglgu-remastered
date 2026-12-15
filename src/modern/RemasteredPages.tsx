@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from '@tanstack/react-router'
 import { Button } from '@/components/ui/button'
 import { officeBySlug } from '@/content/site'
 import { useTitle } from '@/hooks/use-design'
@@ -8,6 +8,7 @@ import { Container } from './ui'
 import { Home } from './pages/Home'
 import { AboutHub, MayorsCorner, MissionVision, Officials, Seal } from './pages/Government'
 import { BusinessPermits, Contact, Downloadables, OfficePage, OfficesIndex, OnlineServices } from './pages/Services'
+import { Stats } from './pages/Stats'
 import { Accommodations, Attractions, Festivals, FoodDining, TourismAbout, TourismArticle, TourismHome, TravelInfo } from './pages/Tourism'
 
 const SITE = 'Municipality of Bayombong'
@@ -30,6 +31,7 @@ const PAGES: Record<string, { title: string; render: () => ReactNode }> = {
   downloadables: { title: 'Downloadable Forms', render: () => <Downloadables /> },
   offices: { title: 'Local Offices', render: () => <OfficesIndex /> },
   contact: { title: 'Contact', render: () => <Contact /> },
+  stats: { title: 'Remaster report', render: () => <Stats /> },
   tourism: { title: 'Visit Bayombong', render: () => <TourismHome /> },
   'tourism-about': { title: 'About Bayombong · Tourism', render: () => <TourismAbout /> },
   'tourist-attractions': { title: 'Tourist Attractions', render: () => <Attractions /> },

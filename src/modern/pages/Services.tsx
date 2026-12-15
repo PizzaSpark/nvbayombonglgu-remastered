@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from '@tanstack/react-router'
 import {
   ArrowRight, ArrowUpRight, Building2, CreditCard, Download, FileSignature, Mail, MapPin, Search,
 } from 'lucide-react'
@@ -8,7 +8,9 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { InputGroup, InputGroupAddon, InputGroupInput } from '@/components/ui/input-group'
 import { ASSETS, OFFICES, officeBySlug } from '@/content/site'
-import { contact, downloads, sectionsOf, type Section } from '@/content/structured'
+import { useContent } from '@/content/query'
+import { contact } from '@/content/structured'
+import { type Section } from '@/content/structured'
 import { Container, DocLink, EmptyNotice, FacebookIcon, Linkify, PageHeader, SectionTitle, Zoomable } from '../ui'
 import { hasContent } from '../RemasteredLayout'
 
@@ -44,6 +46,7 @@ export function OnlineServices() {
 }
 
 export function BusinessPermits() {
+  const { sectionsOf } = useContent()
   const mbplo = sectionsOf('mbplo').sections
   const charter = mbplo.find((s) => /CHARTER/.test(s.heading))?.links[0]?.href
   const dl = mbplo.find((s) => /DOWNLOAD/.test(s.heading))?.links[0]?.href
@@ -74,6 +77,7 @@ export function BusinessPermits() {
 }
 
 export function Downloadables() {
+  const { downloads } = useContent()
   const [q, setQ] = useState('')
   const offices = [...new Set(downloads.map((d) => d.office))]
   const filtered = downloads.filter((d) => `${d.title} ${d.office}`.toLowerCase().includes(q.toLowerCase()))
@@ -87,17 +91,17 @@ export function Downloadables() {
           <InputGroupInput value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search forms — e.g. zoning, building, cemetery" aria-label="Search forms" />
         </InputGroup>
       </PageHeader>
-      <Container className="mt-12 grid gap-10">
+      <Container className="mt-12 grid grid-cols-1 gap-10">
         {offices.map((o) => {
           const list = filtered.filter((d) => d.office === o)
           if (!list.length) return null
           return (
             <section key={o} aria-labelledby={`dl-${o}`}>
-              <div className="mb-4 flex items-baseline justify-between gap-4">
+              <div className="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                 <h2 id={`dl-${o}`} className="font-heading text-2xl font-semibold">{officeName[o] ?? o} <span className="font-sans text-sm font-semibold text-muted-foreground">· {o}</span></h2>
                 {officeSlug[o] && <Link to={`/${officeSlug[o]}`} className="text-sm font-medium text-primary hover:underline dark:text-gold">Office page →</Link>}
               </div>
-              <div className="grid gap-3 md:grid-cols-2">
+              <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
                 {list.map((d) => <DocLink key={d.href} href={d.href} title={d.title} />)}
               </div>
             </section>
@@ -110,6 +114,7 @@ export function Downloadables() {
 }
 
 export function OfficesIndex() {
+  const { pages } = useContent()
   const [q, setQ] = useState('')
   const list = OFFICES.filter((o) => `${o.name} ${o.abbr}`.toLowerCase().includes(q.toLowerCase()))
   return (
@@ -122,7 +127,7 @@ export function OfficesIndex() {
       </PageHeader>
       <Container className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {list.map((o) => {
-          const ready = hasContent(o.slug)
+          const ready = hasContent(pages, o.slug)
           return (
             <Link key={o.slug} to={`/${o.slug}`} className="group flex items-start gap-4 rounded-2xl border bg-card p-5 transition hover:border-primary/40 hover:shadow-md">
               <span className="grid h-12 min-w-12 place-items-center rounded-xl bg-accent px-2 font-mono text-xs font-bold text-accent-foreground">{o.abbr ?? 'MMO'}</span>
@@ -143,6 +148,7 @@ export function OfficesIndex() {
 
 const STATEMENT = /^(MANDATE|VISION|MISSION|SERVICE PLEDGE|ORGANIZATIONAL OUTCOME)$/
 export function OfficePage({ slug }: { slug: string }) {
+  const { sectionsOf } = useContent()
   const office = officeBySlug[slug]
   const { sections } = useMemo(() => sectionsOf(slug), [slug])
   const statements = sections.filter((s) => STATEMENT.test(s.heading))
@@ -160,17 +166,17 @@ export function OfficePage({ slug }: { slug: string }) {
             {' '}<a className="font-medium text-primary underline dark:text-gold" href={contact.emails} target="_blank" rel="noreferrer">offices email directory</a> or visit the Municipal Hall.
           </EmptyNotice>
         ) : (
-          <div className="grid gap-12 lg:grid-cols-[1fr_300px]">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_300px]">
             <div className="min-w-0 space-y-14">
               {statements.length > 0 && (
-                <div className="grid gap-4 md:grid-cols-2">
+                <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
                   {statements.map((s) => {
                     const others = statements.filter((x) => x.heading !== 'MANDATE')
                     const wide = s.heading === 'MANDATE' || (others.length % 2 === 1 && s === others[others.length - 1])
                     return (
                     <Card key={s.heading} className={`gap-3 p-6 ${wide ? 'md:col-span-2' : ''}`}>
                       <p className="text-xs font-bold tracking-[0.18em] text-primary uppercase dark:text-gold">{s.heading.toLowerCase()}</p>
-                      {s.paras.map((p, i) => <p key={i} className="leading-relaxed whitespace-pre-line text-foreground/90">{p.replace(/^[“"]|[”"]$/g, '')}</p>)}
+                      {s.paras.map((p, i) => <p key={i} className="leading-relaxed whitespace-pre-line text-foreground/90 [overflow-wrap:anywhere]">{p.replace(/^[“"]|[”"]$/g, '')}</p>)}
                     </Card>
                     )
                   })}

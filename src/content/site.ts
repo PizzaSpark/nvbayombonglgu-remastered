@@ -1,5 +1,5 @@
-import rawPages from './pages.raw.json'
 import mediaMap from './media.json'
+import routeMap from './routes.json'
 
 export type Block =
   | { t: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'p' | 'li' | 'text' | 'figcaption' | 'blockquote' | 'td' | 'th'; text: string; links?: string[] }
@@ -9,7 +9,6 @@ export type Block =
   | { t: 'table'; rows: string[][] }
 
 export type RawPage = { url: string; title: string; blocks: Block[]; bgs: string[] }
-export const pages = rawPages as unknown as Record<string, RawPage>
 
 type Asset = { src: string; sm: string; w: number; h: number }
 const media = mediaMap as Record<string, Asset>
@@ -68,32 +67,6 @@ export const officeBySlug = Object.fromEntries(OFFICES.map((o) => [o.slug, o]))
 
 /** Menu exactly as on the original site (labels kept verbatim for Classic). */
 export type NavItem = { label: string; to: string; external?: boolean; children?: NavItem[] }
-export const CLASSIC_NAV: NavItem[] = [
-  { label: 'Home', to: '/' },
-  {
-    label: 'About us', to: '/about-us', children: [
-      { label: 'List of LGU Officials', to: '/list-of-lgu-officials' },
-      { label: 'Mayor’s Corner', to: '/mayors-corner' },
-      { label: 'Mission Vision', to: '/mission-vision' },
-      { label: 'Official Seal and Symbol', to: '/official-seal-and-symbol' },
-    ],
-  },
-  {
-    label: 'Online Business Transaction', to: '/clearance-permits', children: [
-      { label: 'Online Transactions', to: 'https://www.filipizen.com/partners/nuevavizcaya_bayombong', external: true },
-      { label: 'Business Permit and Licensing', to: '/business-permit-and-licensing' },
-      { label: 'Downloadables', to: '/downloadables' },
-    ],
-  },
-  {
-    label: 'Local Offices', to: '/contact', children: OFFICES.map((o) => ({
-      label: o.slug === 'mdrrmo' ? 'Municipal Disaster Risk Reduction And Management Office ( MDRRMO)' : o.abbr ? `${pages[o.slug].title.replace(/ - nvbayombonglgu\.com$/, '')}` : o.name,
-      to: `/${o.slug}`,
-    })),
-  },
-  { label: 'Tourism', to: '/tourism' },
-  { label: 'Contact', to: '/contact' },
-]
 
 export const TOURISM_NAV: NavItem[] = [
   { label: 'HOME', to: '/tourism' },
@@ -117,7 +90,7 @@ const urlToRoute: Record<string, string> = {
   'https://nvbayombonglgu.com/?p=2658': '/downloadables',
   'https://nvbayombonglgu.com/?p=3849': '/food-dining',
 }
-for (const [slug, p] of Object.entries(pages)) if (slug !== 'home') urlToRoute[p.url] = `/${slug}`
+for (const [url, slug] of Object.entries(routeMap as Record<string, string>)) if (slug !== 'home') urlToRoute[url] = `/${slug}`
 export function route(href: string): { to: string; internal: boolean } {
   const key = href.split('#')[0]
   if (urlToRoute[key]) return { to: urlToRoute[key], internal: true }
@@ -125,9 +98,6 @@ export function route(href: string): { to: string; internal: boolean } {
   return { to: href, internal: false }
 }
 
-export function classicTitle(slug: string) {
-  return (pages[slug]?.title ?? 'nvbayombonglgu.com').replace(/&#8217;|’/g, '’')
-}
 
 /** Fix the encoding glitches present on the live site (e.g. "u20b1" instead of ₱). */
 export function clean(s: string) {

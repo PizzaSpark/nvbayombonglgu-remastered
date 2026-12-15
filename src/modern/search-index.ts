@@ -1,5 +1,5 @@
-import { OFFICES, pages } from '@/content/site'
-import { attractions, downloads, eateries, lodgings, officials } from '@/content/structured'
+import { OFFICES } from '@/content/site'
+import type { Content } from '@/content/structured'
 
 export type SearchItem = { group: string; label: string; hint?: string; to: string; external?: boolean; keywords?: string }
 
@@ -25,9 +25,10 @@ export const PAGE_LINKS: { label: string; to: string; hint: string }[] = [
   { label: 'Demographic & Economic Profile', to: '/demographic-and-economic-profile', hint: 'Tourism · About' },
   { label: 'Culture & Tourism Vision', to: '/tourism-mission-vision', hint: 'Tourism · About' },
   { label: 'Contact', to: '/contact', hint: 'Address, map & email directory' },
+  { label: 'Remaster report', to: '/stats', hint: 'Speed test, what changed, credits' },
 ]
 
-export function buildIndex(): SearchItem[] {
+export function buildIndex({ pages, attractions, downloads, eateries, lodgings, officials }: Content): SearchItem[] {
   const items: SearchItem[] = []
   for (const p of PAGE_LINKS) items.push({ group: 'Pages', label: p.label, hint: p.hint, to: p.to })
   items.push({ group: 'Services', label: 'Pay & transact online (Filipizen)', hint: 'Business permits, real property tax', to: 'https://www.filipizen.com/partners/nuevavizcaya_bayombong', external: true })

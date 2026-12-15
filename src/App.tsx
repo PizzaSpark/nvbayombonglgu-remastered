@@ -1,55 +1,74 @@
-import { Suspense, lazy, useEffect } from 'react'
-import { BrowserRouter, Route, Routes, useLocation, useParams } from 'react-router-dom'
+import { QueryClient } from '@tanstack/react-query'
+import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client'
+import { createSyncStoragePersister } from '@tanstack/query-sync-storage-persister'
+import {
+  Outlet, RouterProvider, createRootRouteWithContext, createRoute, createRouter, lazyRouteComponent, notFound,
+} from '@tanstack/react-router'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { DesignToggle } from '@/components/DesignToggle'
+import { contentQuery } from '@/content/query'
+import routeMap from '@/content/routes.json'
+import { DesignProvider } from '@/hooks/use-design'
 
-// Each design is its own chunk: visitors only download the one they are viewing.
-const ClassicHome = lazy(() => import('@/classic/ClassicPages').then((m) => ({ default: m.ClassicHome })))
-const ClassicPage = lazy(() => import('@/classic/ClassicPages').then((m) => ({ default: m.ClassicPage })))
-const RemasteredHome = lazy(() => import('@/modern/RemasteredPages').then((m) => ({ default: m.RemasteredHome })))
-const RemasteredPage = lazy(() => import('@/modern/RemasteredPages').then((m) => ({ default: m.RemasteredPage })))
-const RemasteredNotFound = lazy(() => import('@/modern/RemasteredPages').then((m) => ({ default: m.RemasteredNotFound })))
-import { pages } from '@/content/site'
-import { DesignProvider, useDesign } from '@/hooks/use-design'
+/* Data: the scraped site content is one hashed JSON file. TanStack Query fetches
+   it once, keeps it in memory for the session and persists it to localStorage,
+   so repeat visits render instantly with no network wait. */
+const queryClient = new QueryClient({ defaultOptions: { queries: { staleTime: Infinity, gcTime: 1000 * 60 * 60 * 24 * 7 } } })
+const persister = createSyncStoragePersister({ storage: window.localStorage, key: 'bayombong-cache' })
 
-function ScrollToTop() {
-  const { pathname } = useLocation()
-  useEffect(() => {
-    window.scrollTo(0, 0)
-  }, [pathname])
-  return null
-}
+/* Routes: TanStack Router. Every route waits on the content (already cached
+   after the first visit), and links preload their page on hover or focus. */
+const SPA_ONLY = new Set(['offices', 'stats'])
+const KNOWN = new Set([...Object.values(routeMap as Record<string, string>), ...SPA_ONLY])
 
-function Home() {
-  const { design } = useDesign()
-  return design === 'classic' ? <ClassicHome /> : <RemasteredHome />
-}
+const rootRoute = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  loader: ({ context }) => context.queryClient.ensureQueryData(contentQuery),
+  component: () => (
+    <>
+      <DesignToggle />
+      <Outlet />
+    </>
+  ),
+  notFoundComponent: lazyRouteComponent(() => import('@/modern/RemasteredPages'), 'RemasteredNotFound'),
+  pendingComponent: () => <div className="min-h-svh" />,
+})
 
-function Page() {
-  const { slug = '' } = useParams()
-  const { design } = useDesign()
-  const known = slug in pages || slug === 'offices'
-  if (!known) return <RemasteredNotFound />
-  if (design === 'classic' && slug !== 'offices') return <ClassicPage slug={slug} />
-  return <RemasteredPage slug={slug} />
-}
+const indexRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/',
+  component: lazyRouteComponent(() => import('@/modern/RemasteredPages'), 'RemasteredHome'),
+})
+
+const PageView = lazyRouteComponent(() => import('@/modern/RemasteredPages'), 'RemasteredPage')
+const pageRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '$slug',
+  beforeLoad: ({ params }) => {
+    if (!KNOWN.has(params.slug) || params.slug === 'home') throw notFound()
+  },
+  component: function Page() {
+    const { slug } = pageRoute.useParams()
+    return <PageView slug={slug} />
+  },
+})
+
+const router = createRouter({
+  routeTree: rootRoute.addChildren([indexRoute, pageRoute]),
+  context: { queryClient },
+  defaultPreload: 'intent',
+  defaultPreloadStaleTime: 0, // freshness is TanStack Query's job
+  scrollRestoration: true,
+  defaultPendingMinMs: 0,
+})
 
 export default function App() {
   return (
-    <DesignProvider>
-      <TooltipProvider delayDuration={300}>
-        <BrowserRouter>
-          <ScrollToTop />
-          <DesignToggle />
-          <Suspense fallback={<div className="min-h-svh" />}>
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/:slug" element={<Page />} />
-            <Route path="*" element={<RemasteredNotFound />} />
-          </Routes>
-          </Suspense>
-        </BrowserRouter>
-      </TooltipProvider>
-    </DesignProvider>
+    <PersistQueryClientProvider client={queryClient} persistOptions={{ persister, maxAge: 1000 * 60 * 60 * 24 * 7 }}>
+      <DesignProvider>
+        <TooltipProvider delayDuration={300}>
+          <RouterProvider router={router} />
+        </TooltipProvider>
+      </DesignProvider>
+    </PersistQueryClientProvider>
   )
 }

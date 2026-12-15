@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from '@tanstack/react-router'
 import {
   ArrowRight, ArrowUpRight, BadgeCheck, Building2, Compass, CreditCard, Download, FileSignature, MapPin, Search, Users,
 } from 'lucide-react'
@@ -7,7 +7,8 @@ import { Button } from '@/components/ui/button'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 import { Card, CardContent } from '@/components/ui/card'
 import { ASSETS, img } from '@/content/site'
-import { contact, history, mayor, missionVision } from '@/content/structured'
+import { useContent } from '@/content/query'
+import { contact } from '@/content/structured'
 import { Container, SectionTitle, Zoomable } from '../ui'
 
 const SERVICES = [
@@ -38,6 +39,7 @@ const TIMELINE = [
 ]
 
 export function Home() {
+  const { history, mayor, missionVision } = useContent()
   return (
     <>
       {/* Hero */}
@@ -73,13 +75,13 @@ export function Home() {
               className="mt-8 flex w-full max-w-md items-center gap-3 rounded-full border border-white/20 bg-white/10 px-5 py-3 text-left text-white/75 backdrop-blur transition hover:bg-white/15"
             >
               <Search className="size-4" /> Search forms, offices, places…
-              <kbd className="ml-auto rounded border border-white/25 px-1.5 font-mono text-[0.65rem]">Ctrl K</kbd>
+              <kbd className="ml-auto hidden rounded border border-white/25 px-1.5 font-mono text-[0.65rem] whitespace-nowrap sm:inline">Ctrl K</kbd>
             </button>
           </div>
-          <div className="hidden items-end justify-end lg:flex">
-            <Card className="w-full max-w-sm gap-0 overflow-hidden border-white/10 bg-white/10 py-0 text-white ring-white/10 backdrop-blur-xl">
-              <img src={img(ASSETS.mayorPhoto, 'sm')} alt={mayor.name} className="h-60 w-full bg-gradient-to-b from-gold/40 to-transparent object-contain object-bottom" />
-              <CardContent className="p-5">
+          <div className="flex items-end lg:justify-end">
+            <Card className="w-full max-w-sm flex-row gap-0 overflow-hidden border-white/10 bg-white/10 py-0 text-white ring-white/10 backdrop-blur-xl lg:flex-col">
+              <img src={img(ASSETS.mayorPhoto, 'sm')} alt={mayor.name} className="h-auto w-28 shrink-0 bg-gradient-to-b from-gold/40 to-transparent object-contain object-bottom sm:w-36 lg:h-60 lg:w-full" />
+              <CardContent className="self-center p-4 lg:p-5">
                 <p className="text-xs font-semibold tracking-widest text-gold uppercase">Municipal Mayor</p>
                 <p className="mt-1 font-heading text-xl font-semibold">{mayor.name}</p>
                 <Link to="/mayors-corner" className="mt-3 inline-flex items-center gap-1 text-sm text-white/80 hover:text-white">Read the mayor’s message <ArrowRight className="size-4" /></Link>

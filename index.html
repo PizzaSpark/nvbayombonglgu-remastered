@@ -13,14 +13,21 @@
     <meta property="og:image" content="/og.jpg" />
     <title>Municipality of Bayombong, Nueva Vizcaya</title>
     <script>
-      // Apply design + theme before first paint to avoid a flash.
+      // The original design is a static 1:1 mirror under /classic/. Send visitors
+      // who chose it (or ask for it with ?design=classic) there before anything loads.
       (function () {
         try {
           var q = new URLSearchParams(location.search).get('design');
-          var d = q || localStorage.getItem('bayombong-design') || 'remastered';
-          document.documentElement.dataset.design = d;
+          if (q === 'remastered') localStorage.setItem('bayombong-design', 'remastered');
+          if (q === 'classic' || (!q && localStorage.getItem('bayombong-design') === 'classic')) {
+            var pages = ["about-us", "business-permit-and-licensing", "clearance-permits", "contact", "demographic-and-economic-profile", "downloadables", "festival-events", "food-dining", "geography-and-location-map", "history-and-cultural-heritage", "hrmo", "list-of-lgu-officials", "magro", "masso", "mayors-corner", "mayors-office", "mbo", "mbplo", "mcro", "mdrrmo", "meeo", "menro", "meo", "mgso", "mho", "mission-vision", "moa", "mpdo", "mswd", "mto", "official-seal-and-symbol", "osca", "tourism", "tourism-about", "tourism-accomodations", "tourism-mission-vision", "tourist-attractions", "travel-info"];
+            var slug = location.pathname.replace(/^\/+|\/+$/g, '');
+            localStorage.setItem('bayombong-design', 'classic');
+            location.replace(pages.indexOf(slug) >= 0 ? '/classic/' + slug + '/' : '/classic/');
+            return;
+          }
           var t = localStorage.getItem('bayombong-theme');
-          if (d !== 'classic' && (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches))) document.documentElement.classList.add('dark');
+          if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
         } catch (e) {}
       })();
     </script>

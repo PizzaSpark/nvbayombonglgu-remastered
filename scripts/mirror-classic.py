@@ -63,21 +63,19 @@ def fetch_asset(rel):
 
 
 def presized(url):
-    """Images the original already gets resized by its CDN (e.g. .../cdn-cgi/image/w=375,h=362/...).
-    Their layout depends on that exact size, so <img> tags keep them as they are."""
-    return 'cdn-cgi/image/' in url and re.search(r'[,/]w=\d+', url) is not None
+    """Remote images the original requests at an exact size or crop (its CDN's
+    /cdn-cgi/image/w=…/ or ?w=…&h=… URLs). The layout depends on that exact file,
+    so the mirror keeps them as they are, wherever they appear."""
+    return ('cdn-cgi/image/' in url and re.search(r'[,/]w=\d+', url) is not None) or re.search(r'[?&]w=\d+', url) is not None
 
 
 def local_media(text):
-    """Background images and other remote media -> the optimized local copy."""
+    """Other remote media (full-size originals) -> the optimized local copy."""
     for url, a in MEDIA.items():
+        if presized(url):
+            continue
         for v in (url, url.replace('&', '&amp;')):
-            if v not in text:
-                continue
-            if presized(url):  # only as a CSS background, where it is scaled to fit anyway
-                for q in ('url(', 'url("', "url('", 'url(&quot;'):
-                    text = text.replace(q + v, q + a['src'])
-            else:
+            if v in text:
                 text = text.replace(v, a['src'])
     return text
 

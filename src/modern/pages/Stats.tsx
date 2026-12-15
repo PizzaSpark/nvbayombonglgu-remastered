@@ -247,7 +247,23 @@ export function Stats() {
           </ol>
         </section>
 
-        <section className="mt-20" aria-labelledby="dev">
+        <section className="mt-20" aria-labelledby="wp">
+          <Card className="gap-3 border-primary/30 bg-primary/5 p-6 sm:p-8 dark:border-gold/30 dark:bg-gold/5">
+            <Badge variant="outline" className="w-fit"><Code2 /> Built with React, ready for WordPress</Badge>
+            <h2 id="wp" className="font-heading text-2xl font-semibold sm:text-3xl">Can this run on the LGU’s current WordPress?</h2>
+            <p className="max-w-3xl text-muted-foreground">
+              Yes. This remaster is built with React so it could be made and shown quickly, but nothing in it depends on React.
+              The same design, pages and speed improvements can easily be rebuilt as a WordPress theme, the stack the official site
+              already runs on. Staff would keep updating pages, officials and downloadable forms from the WordPress dashboard they
+              already know, with no new system to learn.
+            </p>
+            <p className="max-w-3xl font-medium">
+              If the Municipality of Bayombong wants this made for them, on WordPress or as it is, contact me anytime. The details are below.
+            </p>
+          </Card>
+        </section>
+
+        <section className="mt-12" aria-labelledby="dev">
           <Card className="overflow-hidden p-0">
             <div className="grid md:grid-cols-[1fr_1.3fr]">
               <div className="flex flex-col justify-between gap-6 bg-forest p-8 text-white">
@@ -260,8 +276,8 @@ export function Stats() {
               </div>
               <CardContent className="grid content-center gap-3 p-8">
                 <CardHeader className="px-0">
-                  <CardTitle className="font-heading text-2xl">Want your website remastered?</CardTitle>
-                  <CardDescription>This project shows an older government site rebuilt with the same information, faster and easier to use. Get in touch to talk about yours.</CardDescription>
+                  <CardTitle className="font-heading text-2xl">Want this for your LGU, or your own site remastered?</CardTitle>
+                  <CardDescription>This project shows an older government site rebuilt with the same information, faster and easier to use. On WordPress or React: contact me anytime.</CardDescription>
                 </CardHeader>
                 <a href="tel:+639272946042" className="flex items-center gap-3 rounded-xl border p-4 transition hover:bg-muted">
                   <span className="grid size-10 place-items-center rounded-lg bg-accent text-accent-foreground"><Phone className="size-5" /></span>
@@ -273,7 +289,7 @@ export function Stats() {
                   <ArrowUpRight className="size-4 text-muted-foreground transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </a>
                 <div className="flex flex-wrap gap-2 pt-1 text-xs text-muted-foreground">
-                  <span className="inline-flex items-center gap-1"><Code2 className="size-3.5" /> React · TypeScript · Node</span>
+                  <span className="inline-flex items-center gap-1"><Code2 className="size-3.5" /> React · TypeScript · Node · WordPress</span>
                   <span className="inline-flex items-center gap-1"><Briefcase className="size-3.5" /> Available for projects</span>
                 </div>
               </CardContent>
